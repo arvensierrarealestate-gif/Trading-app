@@ -166,6 +166,18 @@
           "cow-print": "/assets/photos/cat-cave-cow-size-thumb.jpg",
           "green-dino": "/assets/photos/cat-cave-green-size-thumb.jpg"
         }
+      },
+      {
+        "label": "In use",
+        "alt": "A Bengal cat lying on the cushion inside the cow-print cave, looking out through the front opening",
+        "src": {
+          "cow-print": "/assets/photos/cat-cave-cow-inuse.jpg"
+        },
+        "thumb": {
+          "cow-print": "/assets/photos/cat-cave-cow-inuse-thumb.jpg"
+        },
+        "note": "Real photo of the Cow Print edition with a cat inside; the Green Dinosaur edition has not been photographed in use yet.",
+        "optional": true
       }
     ],
     "problem": [

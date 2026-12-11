@@ -318,7 +318,8 @@ var BASE = "{{BASE}}";
   // ── 2. Gallery (shared by every angle; photos follow the selected design) ──
   var confirmed = CONFIG.variants.filter(function (x) { return x.status === "hero" || x.available; }), unconfirmed = CONFIG.variants.length - confirmed.length;
   var selected = confirmed.filter(function (x) { return x.id === angle.variant; })[0] || confirmed[0] || CONFIG.variants[0], qty = 1;
-  var G = CONFIG.media.gallery, gi = 0;
+  function views() { return CONFIG.media.gallery.filter(function (g) { return !g.optional || srcFor(g, "src"); }); }   // optional views (e.g. "In use") show only for a colour that has the photo
+  var G = views(), gi = 0;
   function srcFor(g, key) { var v = g[key]; if (!v) return null; return typeof v === "string" ? v : (v[selected.id] || null); }
   function galleryMedia(el, g, big) {
     el.innerHTML = ""; var src = srcFor(g, "src");
@@ -337,7 +338,7 @@ var BASE = "{{BASE}}";
     var have = G.filter(function (g) { return srcFor(g, "src"); }).length;
     $("galNote").hidden = false; $("galNote").textContent = have === G.length ? "All " + G.length + " views photographed for the " + selected.edition + "." : have ? have + " of " + G.length + " views photographed for the " + selected.edition + "; the rest follow once the sample arrives." : "Photography of the " + selected.edition + " follows once the sample arrives.";
   }
-  function renderGallery() { renderThumbs(); renderMain(); }
+  function renderGallery() { G = views(); if (gi >= G.length) gi = 0; renderThumbs(); renderMain(); }
   // lightbox
   var lbLast = null, touchX = null;
   function lbRender() { var g = G[gi]; galleryMedia($("lbMedia"), g, true); $("lbTitle").textContent = g.label + (g.note ? " · " + g.note : "") + (g.src ? "" : " · final photo pending"); $("lbCount").textContent = (gi + 1) + " / " + G.length; }

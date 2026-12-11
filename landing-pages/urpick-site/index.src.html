@@ -657,7 +657,7 @@
     </div>
     <div>
       <div class="callout-box why-photo">
-        <img src="assets/photos/cat-cave-cow-size.jpg" alt="A tabby cat sitting beside the UrPick Cozy Cat Cave in cow print on a living-room rug" loading="lazy" decoding="async" width="1000" height="1000">
+        <img src="assets/photos/cat-cave-cow-inuse-room.jpg" alt="A Bengal cat lying inside the UrPick Cozy Cat Cave in cow print, in a bright living room beside a plant" loading="lazy" decoding="async" width="1122" height="1402">
         <span class="callout" style="left:6%;top:6%"><i></i>Their Own Little Space</span>
         <span class="callout c2" style="right:5%;top:14%"><i></i>Cozy &amp; Enclosed</span>
         <span class="callout" style="left:6%;bottom:7%"><i></i>A Quiet Retreat</span>
@@ -1588,7 +1588,7 @@
   var DEFAULT_COLORS = JSON.parse(JSON.stringify(PRODUCT.colors)), DEFAULT_GALLERY = JSON.parse(JSON.stringify(PRODUCT.gallery));
   PRODUCT.landing = null;
   function srcFor(g, key, variantId) { var v = g[key]; if (!v) return null; return typeof v === "string" ? v : (v[variantId] || null); }
-  function galleryFor(L, variantId) { return L.media.gallery.map(function (g) { return { note: g.label, src: srcFor(g, "src", variantId), thumb: srcFor(g, "thumb", variantId), alt: g.alt }; }); }
+  function galleryFor(L, variantId) { return L.media.gallery.filter(function (g) { return !g.optional || srcFor(g, "src", variantId); }).map(function (g) { return { note: g.label, src: srcFor(g, "src", variantId), thumb: srcFor(g, "thumb", variantId), alt: g.alt }; }); }
   function setProduct(item) {
     // Swap the detail page to a catalog item. Variant ids carry the product id so cart lines stay distinct per product.
     PRODUCT.id = item.id; PRODUCT.cat = item.cat; PRODUCT.name = item.name; PRODUCT.price = item.price; PRODUCT.landing = item.landing || null;
