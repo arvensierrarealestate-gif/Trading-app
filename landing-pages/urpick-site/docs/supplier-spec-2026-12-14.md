@@ -39,3 +39,7 @@ Supplier wording not published on the site because it cannot be verified from he
 ## Shopify follow-up (needs an authenticated Shopify session)
 
 Push the same values to product 10422837346523: `urpick.external_dimensions`, `interior_dimensions`, `entrance`, `weight`, `materials`, `construction`, `care`, `size_guide`, `sizes_note`, `fit_tip`, `whats_included`, `pending_items`; variant `size_cm` / `size_in` for the six variants; refresh the description drawers. `specs_confirmed` stays false until the size chart is settled.
+
+## Sample read from the photos (14 Dec 2026)
+
+Proportions off the frontal photo (fractions of the outer width): height ≈ 1.0–1.1, opening ≈ 0.75 wide and ≈ 0.70 of the height, rim tube ≈ 0.12, floor ≈ 0.75. The December spec's openings (0.55–0.60 wide, 0.36–0.53 tall) do not describe this sample; the quotation gives no openings. Using the curled adult Bengal as the only scale, the sample is roughly 38–45 cm wide outside with a floor of 30–35 cm: not a Medium on either chart, consistent with Large or Extra Large on both. Estimates only; nothing from them is published. Build: rim tube firm (keep); shell thin, roof dips and side wall bows when empty; lining thin and pale; cushion a flat pad; pom-pom on a string; bottom not photographed. Factory asks, the nine-number measuring plan and the supplier message are in the deep-dive page (claude.ai artifact "Cat Cave sample read").
