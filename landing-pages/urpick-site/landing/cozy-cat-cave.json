@@ -6,7 +6,7 @@
   "shortName": "Cat Cave",
   "productId": "urpick-cat-cave",
   "status": "preview",
-  "statusNote": "Preview build. Ordering opens once the supplier confirms price, stock and dimensions.",
+  "statusNote": "Preview build. Ordering opens once the supplier confirms price and stock and we have checked the dimensions on our sample.",
   "currency": "USD",
   "price": null,
   "compareAt": null,
@@ -64,17 +64,17 @@
   ],
   "highlights": [
     "Enclosed cave with one front opening",
-    "Plush entrance trim, cushioned floor"
+    "Removable cushion, plush entrance trim"
   ],
-  "highlightsNote": "From the product description. Materials, dimensions and care are confirmed with the supplier before launch.",
+  "highlightsNote": "From the supplier specification. Dimensions are checked against our sample before launch.",
   "specs": {
-    "external": "Available in three sizes: Medium 35 × 35 × 31 cm (13.8 × 13.8 × 12.2 in), Large 43 × 40 × 35 cm (16.9 × 15.7 × 13.8 in), Extra Large 48 × 45 × 38 cm (18.9 × 17.7 × 15.0 in).",
-    "interior": "Measurements pending supplier confirmation.",
-    "entrance": "Semi-enclosed entrance with plush trim. Exact opening dimensions pending confirmation.",
-    "weight": "Pending supplier confirmation.",
-    "materials": "Sponge and PP foam construction with an Oxford fabric bottom, according to supplier specifications.",
-    "construction": "Soft, semi-enclosed cat cave with an interior cushion. Collapsible design as described by the supplier.",
-    "care": "Cleaning instructions pending supplier confirmation.",
+    "external": "Supplier specification, three sizes: Medium 33 × 33 × 33 cm (13 × 13 × 13 in), Large 36 × 36 × 36 cm (14.2 × 14.2 × 14.2 in), Extra Large 40 × 40 × 40 cm (15.7 × 15.7 × 15.7 in). Not yet independently verified; we check them on our sample before ordering opens.",
+    "interior": "Not yet measured. The walls are plush over 2 cm sponge, so the usable inside is smaller than the external size; we measure our sample and publish it here.",
+    "entrance": "One front opening with plush trim. Supplier-stated opening: Medium 18 × 12 cm (7.1 × 4.7 in), Large 20 × 15 cm (7.9 × 5.9 in), Extra Large 24 × 21 cm (9.4 × 8.3 in).",
+    "weight": "Product weight not yet stated by the supplier. The supplier's pet-weight guidance is Medium around 7 kg (15 lb), Large around 12 kg (26 lb), Extra Large around 24 kg (53 lb); guidance only, not a fit guarantee.",
+    "materials": "Short plush exterior over 2 cm sponge, PP cotton filling, Oxford fabric bottom with non-slip dots that the supplier describes as waterproof. From the supplier specification.",
+    "construction": "Soft, semi-enclosed cave with one front opening and a single removable cushion; no other accessories are listed by the supplier. Collapsible design: it holds a dome shape but is not rigid, and the opening can slump a little when empty, as seen on our sample.",
+    "care": "The cushion lifts out and can be machine- or hand-washed, according to the supplier. Care for the outer shell is confirmed from the care label before ordering opens.",
     "safety": "Material safety documentation pending supplier confirmation."
   },
   "shipping": {
@@ -266,7 +266,7 @@
       "format": "M05 Faceless / product",
       "eyebrow": "Cow Print Enclosed Plush Cat Cave",
       "headline": "An Enclosed Plush Cave With a Cow-Print Shell.",
-      "sub": "One front opening, a cushioned interior and plush entrance trim. Dimensions, materials and care are listed below as they are confirmed.",
+      "sub": "One front opening, a removable cushion and plush entrance trim. Dimensions, materials and care below come from the supplier specification and are checked on our sample.",
       "media": "hero",
       "video": "demoVideo",
       "variant": "cow-print"
@@ -286,7 +286,7 @@
     },
     {
       "title": "Soft where it counts",
-      "text": "Cushioned floor and plush trim around the entrance. Cushion details are confirmed with the supplier before launch."
+      "text": "A removable cushion on the floor and plush trim around the entrance. The supplier says the cushion is machine- or hand-washable; we confirm it on our sample."
     },
     {
       "title": "Looks like it belongs",
@@ -297,7 +297,7 @@
     {
       "id": "fit",
       "q": "Will my cat fit?",
-      "a": "Three supplier-listed external sizes (Medium 35 × 35 × 31 cm, Large 43 × 40 × 35 cm, Extra Large 48 × 45 × 38 cm) are in the Dimensions & fit panel above, in centimetres and inches. These dimensions have not yet been independently verified, and usable interior and entrance measurements are pending supplier confirmation, so we do not claim a fit for any particular size of cat yet."
+      "a": "The supplier lists three external sizes, Medium 33 × 33 × 33 cm, Large 36 × 36 × 36 cm and Extra Large 40 × 40 × 40 cm, with front openings of 18 × 12, 20 × 15 and 24 × 21 cm, all in the Dimensions & fit panel above in centimetres and inches. The supplier's own guidance is Medium for cats around 7 kg, Large around 12 kg and Extra Large around 24 kg. These figures have not yet been independently verified and the usable interior is not yet measured, so we do not promise a fit for any particular cat."
     },
     {
       "id": "use",
@@ -312,13 +312,13 @@
     {
       "id": "clean",
       "q": "How do I clean it?",
-      "a": "Cleaning instructions are pending supplier confirmation and will be published here as soon as we have them. We will not claim a removable cover or machine-washability before that.",
+      "a": "The cushion lifts out and can be machine- or hand-washed, according to the supplier. Instructions for the shell itself are confirmed from the care label before ordering opens; until then we suggest spot-cleaning it.",
       "specKey": "care"
     },
     {
       "id": "shape",
       "q": "Will it hold its shape?",
-      "a": "Construction and materials are listed here once confirmed, along with what we observe on the sample. No stability claims until then.",
+      "a": "It is a soft cave, not a rigid house: short plush over 2 cm sponge walls with a PP cotton fill. It holds a dome shape with a cat inside, and the opening can slump a little when it is empty, as we saw on our sample. It packs flat for storage.",
       "specKey": "construction"
     },
     {
@@ -341,8 +341,8 @@
     "debug": true
   },
   "missing": [
-    "Supplier-confirmed usable interior and entrance dimensions, weight; independent verification of the external sizes; which of the three supplier sizes each edition is sold in",
-    "Exact cleaning instructions",
+    "One agreed size chart: the supplier specification (Dec 2026) lists 33, 36 and 40 cm cubes, while quotation P-261029 (29 Oct 2026) lists 35 × 35 × 31, 43 × 40 × 35 and 48 × 45 × 38 cm; measure our sample and have the supplier confirm one chart. Usable interior and product weight. Which size each edition is sold in.",
+    "Care instructions for the shell (cushion: removable, machine or hand wash, per supplier). Confirmation that the ears, horns, spikes and pom-pom are included, since the specification says no decorations.",
     "Material safety documentation",
     "Selling price and any compare-at price",
     "Confirmed variants and Shopify variant IDs",
@@ -389,49 +389,64 @@
       "id": "m",
       "name": "Medium",
       "cm": [
-        35,
-        35,
-        31
+        33,
+        33,
+        33
       ],
       "in": [
-        13.8,
-        13.8,
-        12.2
-      ]
+        13.0,
+        13.0,
+        13.0
+      ],
+      "opening_cm": [
+        18,
+        12
+      ],
+      "pet_kg": 7
     },
     {
       "id": "l",
       "name": "Large",
       "cm": [
-        43,
-        40,
-        35
+        36,
+        36,
+        36
       ],
       "in": [
-        16.9,
-        15.7,
-        13.8
-      ]
+        14.2,
+        14.2,
+        14.2
+      ],
+      "opening_cm": [
+        20,
+        15
+      ],
+      "pet_kg": 12
     },
     {
       "id": "xl",
       "name": "Extra Large",
       "cm": [
-        48,
-        45,
-        38
+        40,
+        40,
+        40
       ],
       "in": [
-        18.9,
-        17.7,
-        15.0
-      ]
+        15.7,
+        15.7,
+        15.7
+      ],
+      "opening_cm": [
+        24,
+        21
+      ],
+      "pet_kg": 24
     }
   ],
-  "sizesNote": "External size (length × width × height) in three supplier-listed sizes. Dimensions are provided by the supplier and have not yet been independently verified. Which sizes each colour is sold in is confirmed with the product catalog; none is confirmed yet.",
+  "sizesNote": "External size (length × width × height) in the three sizes from the supplier's specification. Dimensions are supplier-stated and have not yet been independently verified; we measure our sample before ordering opens. Which sizes each colour is sold in is confirmed with the product catalog; none is confirmed yet.",
   "fitTip": {
     "title": "Finding the right fit",
-    "text": "Measure your cat's preferred resting position, curled up and stretched out, and compare it with the external sizes above. Allow some room inside, since these are outer dimensions; usable interior measurements follow once the supplier confirms them."
+    "text": "Measure your cat's preferred resting position, curled up and stretched out, and compare it with the external sizes above. Allow some room inside, since these are outer dimensions with padded walls; usable interior measurements follow once we have measured our sample."
   },
   "shopify": {
     "domain": "0b1qjx-f5.myshopify.com",

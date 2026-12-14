@@ -37,3 +37,13 @@ Goal: waitlist signups (Lead) for the UrPick Cozy Cat Cave. No price, delivery t
 ## Measuring
 - Meta: Leads and cost per Lead per ad (utm_content tells them apart).
 - Shopify: Customers tagged `waitlist:urpick-cat-cave`; each note carries utm_content, so signups per angle can be counted.
+
+## Static ads (11 Dec 2026)
+Design canvas: https://claude.ai/artifact/1TjJr5mJo2d4urgi2HWqur (export each artboard as PNG at 1×; sizes are already 1080 px).
+Built from the competitor read: the contrast structure (Cattasaurus's one benefit-led winner), the hideaway angle (Inbuyus's two 30-day-plus runners), and the Why UrPick privacy line. No sale or scarcity copy.
+- Ad 1 · Contrast · 4:5 · real photo (cat inside, close) · "Your cat took your favorite spot." / "Give them one of their own." · Join the waitlist · 10% off your first order. Hear first when ordering opens.
+- Ad 2 · Hideaway · 4:5 · real photo (room) over a cream panel · "A little hideaway of their own." / "Cozy. Enclosed. Just for them."
+- Ad 3 · Privacy, product-led · 4:5 · three-quarter render on sand · "Because even cats need a little privacy." · three feature chips from the landing-page highlights (enclosed cave with one front opening, plush trim around the entrance, cushioned floor).
+- Ad 4 · Contrast · 9:16 Stories/Reels · real photo (door).
+- Ad 5 · Hideaway · 1:1 · split layout.
+Ads Manager: add each as a separate ad in the same ad set with the matching angle link (`utm_content=static-contrast`, `static-hideaway`, `static-privacy`) so statics can be compared with the video.
