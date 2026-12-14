@@ -15,7 +15,7 @@
   "pricing_locked": {
     "decidedOn": "2026-12-14",
     "bySize": {
-      "l": 44.99
+      "xl": 44.99
     },
     "shipping": {
       "policy": "customer-paid",
@@ -32,11 +32,11 @@
   },
   "variant_prices": [
     {
-      "id": "gid://shopify/ProductVariant/51159188177115",
+      "id": "gid://shopify/ProductVariant/51159188209883",
       "price": "44.99"
     },
     {
-      "id": "gid://shopify/ProductVariant/51159188275419",
+      "id": "gid://shopify/ProductVariant/51159188308187",
       "price": "44.99"
     }
   ],

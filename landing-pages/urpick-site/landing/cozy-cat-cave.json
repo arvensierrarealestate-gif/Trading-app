@@ -455,20 +455,20 @@
   "pricing": {
     "decidedOn": "2026-12-14",
     "display": false,
-    "note": "Locked by the owner on 14 Dec 2026 from the research workbook's unit-economics model: Large only at launch, $44.99. Not shown on the site until ordering opens; `price` above stays null so nothing is purchasable before then.",
+    "note": "Locked by the owner on 14 Dec 2026 from the research workbook's unit-economics model: one size at launch, $44.99. First locked as the Large; moved to the Extra Large the same evening once the order sheet showed the photographed sample is the XL. Not shown on the site until ordering opens; `price` above stays null so nothing is purchasable before then.",
     "currency": "USD",
     "launchSizes": [
-      "l"
+      "xl"
     ],
     "bySize": {
-      "l": 44.99
+      "xl": 44.99
     },
     "notOfferedAtLaunch": {
       "m": "hold",
-      "xl": "hold"
+      "l": "hold"
     },
     "marginFloor": 0.2,
-    "marginFloorNote": "At least 20 percent after-ad margin on revenue per order; profit rolls into the next purchase order. At $44.99 with paid shipping this caps ad cost per order at about $13 with 3PL lines or about $16 fulfilled from home.",
+    "marginFloorNote": "At least 20 percent after-ad margin on revenue per order; profit rolls into the next purchase order. At $44.99 with paid shipping and the XL factory price this caps ad cost per order at about $11.50 with 3PL lines or about $14.70 fulfilled from home.",
     "compareAt": null,
     "shipping": {
       "policy": "customer-paid",
@@ -482,9 +482,9 @@
       "scope": "waitlist subscribers, first order only"
     },
     "returns": "Proposed 30-day returns for unused items in their original condition.",
-    "basis": "Workbook conventions: Large after-ad contribution about $13.60 per order (26 percent) at $44.99 with paid shipping, a $10 ad cost and the discount on half the orders; about $17 (32 percent) fulfilled from home. Free shipping drops it to 17 percent.",
-    "launchSizeReason": "Owner, 14 Dec 2026: a Large suits small and medium cats as well, so one size covers the range. Not a fit claim on the site until the interior is measured.",
+    "basis": "Workbook conventions with the quotation's XL price ($6.90 at 100–300 pcs): after-ad contribution about $12 per order (23 percent) at $44.99 with paid shipping, a $10 ad cost and the discount on half the orders; about $15.30 (29 percent) fulfilled from home. Free shipping drops the home case to about 12 percent, below the floor.",
+    "launchSizeReason": "Owner, 14 Dec 2026 (evening): launch with the Extra Large, the photographed and cat-tested sample, after the order sheet showed it is the XL. The earlier Large lock rested on one size covering small and medium cats; the XL covers the same range. Not a fit claim on the site until the interior is measured.",
     "sampleSize": "xl",
-    "launchSizeReview": "The order sheet shows both samples are 48 × 45 × 38 cm, the quotation's Extra Large. The Large lock was taken before this was known; the owner decides whether the launch size is the photographed XL or the smaller L."
+    "launchSizeReview": "Resolved 14 Dec 2026: the order sheet shows both samples are 48 × 45 × 38 cm, the quotation's Extra Large. The owner chose the XL as the launch size; Medium and Large are held."
   }
 }
