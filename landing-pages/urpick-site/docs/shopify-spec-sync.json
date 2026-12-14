@@ -46,7 +46,7 @@
       "namespace": "urpick",
       "key": "external_dimensions",
       "type": "multi_line_text_field",
-      "value": "Supplier specification, three sizes: Medium 33 × 33 × 33 cm (13 × 13 × 13 in), Large 36 × 36 × 36 cm (14.2 × 14.2 × 14.2 in), Extra Large 40 × 40 × 40 cm (15.7 × 15.7 × 15.7 in). Not yet independently verified; we check them on our sample before ordering opens."
+      "value": "Three sizes on the supplier's quotation and order sheet: Medium 35 × 35 × 31 cm (13.8 × 13.8 × 12.2 in), Large 43 × 40 × 35 cm (16.9 × 15.7 × 13.8 in), Extra Large 48 × 45 × 38 cm (18.9 × 17.7 × 15.0 in). Our photographed sample is the Extra Large. Not yet independently verified; we measure it before ordering opens."
     },
     {
       "ownerId": "gid://shopify/Product/10422837346523",
@@ -60,14 +60,14 @@
       "namespace": "urpick",
       "key": "entrance",
       "type": "multi_line_text_field",
-      "value": "One front opening with plush trim. Supplier-stated opening: Medium 18 × 12 cm (7.1 × 4.7 in), Large 20 × 15 cm (7.9 × 5.9 in), Extra Large 24 × 21 cm (9.4 × 8.3 in)."
+      "value": "One front opening with plush trim. On our sample the opening is about three quarters of the cave's width and most of its height; the exact measurement follows once we have taped it."
     },
     {
       "ownerId": "gid://shopify/Product/10422837346523",
       "namespace": "urpick",
       "key": "weight",
       "type": "multi_line_text_field",
-      "value": "Product weight not yet stated by the supplier. The supplier's pet-weight guidance is Medium around 7 kg (15 lb), Large around 12 kg (26 lb), Extra Large around 24 kg (53 lb); guidance only, not a fit guarantee."
+      "value": "Product weight pending supplier confirmation."
     },
     {
       "ownerId": "gid://shopify/Product/10422837346523",
@@ -102,14 +102,14 @@
       "namespace": "urpick",
       "key": "size_guide",
       "type": "json",
-      "value": "[{\"id\": \"m\", \"name\": \"Medium\", \"cm\": [33, 33, 33], \"in\": [13.0, 13.0, 13.0], \"opening_cm\": [18, 12], \"pet_kg\": 7}, {\"id\": \"l\", \"name\": \"Large\", \"cm\": [36, 36, 36], \"in\": [14.2, 14.2, 14.2], \"opening_cm\": [20, 15], \"pet_kg\": 12}, {\"id\": \"xl\", \"name\": \"Extra Large\", \"cm\": [40, 40, 40], \"in\": [15.7, 15.7, 15.7], \"opening_cm\": [24, 21], \"pet_kg\": 24}]"
+      "value": "[{\"id\": \"m\", \"name\": \"Medium\", \"cm\": [35, 35, 31], \"in\": [13.8, 13.8, 12.2]}, {\"id\": \"l\", \"name\": \"Large\", \"cm\": [43, 40, 35], \"in\": [16.9, 15.7, 13.8]}, {\"id\": \"xl\", \"name\": \"Extra Large\", \"cm\": [48, 45, 38], \"in\": [18.9, 17.7, 15.0]}]"
     },
     {
       "ownerId": "gid://shopify/Product/10422837346523",
       "namespace": "urpick",
       "key": "sizes_note",
       "type": "multi_line_text_field",
-      "value": "External size (length × width × height) in the three sizes from the supplier's specification. Dimensions are supplier-stated and have not yet been independently verified; we measure our sample before ordering opens. Which sizes each colour is sold in is confirmed with the product catalog; none is confirmed yet."
+      "value": "External size (length × width × height) in the three sizes on the supplier's quotation and order sheet. Our photographed sample is the Extra Large. Dimensions are supplier-stated and have not yet been independently verified; we measure the sample before ordering opens. Which sizes each colour is sold in is confirmed with the product catalog; none is confirmed yet."
     },
     {
       "ownerId": "gid://shopify/Product/10422837346523",
@@ -137,7 +137,7 @@
       "namespace": "urpick",
       "key": "pending_items",
       "type": "list.single_line_text_field",
-      "value": "[\"One agreed size chart: the supplier specification (Dec 2026) lists 33, 36 and 40 cm cubes, while quotation P-261029 (29 Oct 2026) lists 35 × 35 × 31, 43 × 40 × 35 and 48 × 45 × 38 cm; measure our sample and have the supplier confirm one chart. Usable interior and product weight. Which size each edition is sold in.\", \"Care instructions for the shell (cushion: removable, machine or hand wash, per supplier). Confirmation that the ears, horns, spikes and pom-pom are included, since the specification says no decorations.\", \"Material safety documentation\", \"Selling price and any compare-at price\", \"Confirmed variants and Shopify variant IDs\", \"Inventory and stock status\", \"Fulfilment cost and shipping subsidy\", \"Final shipping options, costs and delivery estimates; final returns terms (30-day period is proposed)\", \"Checkout integration (Shopify domain and storefront token)\", \"Meta Pixel ID and Conversions API access token (server side)\", \"TikTok Pixel ID and Events API access token (server side)\", \"Customer service phone or hours, if any beyond email\", \"Authentic customer reviews and photos, with permission\", \"Final approved media: Bruce photos for any future lifestyle use; product demonstration footage\"]"
+      "value": "[\"Independent check of the quotation's size chart (the order sheet confirms our sample is the 48 × 45 × 38 cm Extra Large; the December text with 33, 36 and 40 cm cubes and small openings does not describe this product). Usable interior, opening and product weight from the sample. Which size each edition is sold in.\", \"Care instructions for the shell (cushion: removable, machine or hand wash, per supplier). Confirmation that the ears, horns, spikes and pom-pom are included, since the specification says no decorations.\", \"Material safety documentation\", \"Selling price and any compare-at price\", \"Confirmed variants and Shopify variant IDs\", \"Inventory and stock status\", \"Fulfilment cost and shipping subsidy\", \"Final shipping options, costs and delivery estimates; final returns terms (30-day period is proposed)\", \"Checkout integration (Shopify domain and storefront token)\", \"Meta Pixel ID and Conversions API access token (server side)\", \"TikTok Pixel ID and Events API access token (server side)\", \"Customer service phone or hours, if any beyond email\", \"Authentic customer reviews and photos, with permission\", \"Final approved media: Bruce photos for any future lifestyle use; product demonstration footage\"]"
     },
     {
       "ownerId": "gid://shopify/Product/10422837346523",
@@ -158,14 +158,14 @@
       "namespace": "urpick",
       "key": "size_cm",
       "type": "single_line_text_field",
-      "value": "33 × 33 × 33 cm"
+      "value": "35 × 35 × 31 cm"
     },
     {
       "ownerId": "gid://shopify/ProductVariant/51159188144347",
       "namespace": "urpick",
       "key": "size_in",
       "type": "single_line_text_field",
-      "value": "13.0 × 13.0 × 13.0 in"
+      "value": "13.8 × 13.8 × 12.2 in"
     },
     {
       "ownerId": "gid://shopify/ProductVariant/51159188144347",
@@ -179,14 +179,14 @@
       "namespace": "urpick",
       "key": "size_cm",
       "type": "single_line_text_field",
-      "value": "36 × 36 × 36 cm"
+      "value": "43 × 40 × 35 cm"
     },
     {
       "ownerId": "gid://shopify/ProductVariant/51159188177115",
       "namespace": "urpick",
       "key": "size_in",
       "type": "single_line_text_field",
-      "value": "14.2 × 14.2 × 14.2 in"
+      "value": "16.9 × 15.7 × 13.8 in"
     },
     {
       "ownerId": "gid://shopify/ProductVariant/51159188177115",
@@ -200,14 +200,14 @@
       "namespace": "urpick",
       "key": "size_cm",
       "type": "single_line_text_field",
-      "value": "40 × 40 × 40 cm"
+      "value": "48 × 45 × 38 cm"
     },
     {
       "ownerId": "gid://shopify/ProductVariant/51159188209883",
       "namespace": "urpick",
       "key": "size_in",
       "type": "single_line_text_field",
-      "value": "15.7 × 15.7 × 15.7 in"
+      "value": "18.9 × 17.7 × 15.0 in"
     },
     {
       "ownerId": "gid://shopify/ProductVariant/51159188209883",
@@ -221,14 +221,14 @@
       "namespace": "urpick",
       "key": "size_cm",
       "type": "single_line_text_field",
-      "value": "33 × 33 × 33 cm"
+      "value": "35 × 35 × 31 cm"
     },
     {
       "ownerId": "gid://shopify/ProductVariant/51159188242651",
       "namespace": "urpick",
       "key": "size_in",
       "type": "single_line_text_field",
-      "value": "13.0 × 13.0 × 13.0 in"
+      "value": "13.8 × 13.8 × 12.2 in"
     },
     {
       "ownerId": "gid://shopify/ProductVariant/51159188242651",
@@ -242,14 +242,14 @@
       "namespace": "urpick",
       "key": "size_cm",
       "type": "single_line_text_field",
-      "value": "36 × 36 × 36 cm"
+      "value": "43 × 40 × 35 cm"
     },
     {
       "ownerId": "gid://shopify/ProductVariant/51159188275419",
       "namespace": "urpick",
       "key": "size_in",
       "type": "single_line_text_field",
-      "value": "14.2 × 14.2 × 14.2 in"
+      "value": "16.9 × 15.7 × 13.8 in"
     },
     {
       "ownerId": "gid://shopify/ProductVariant/51159188275419",
@@ -263,14 +263,14 @@
       "namespace": "urpick",
       "key": "size_cm",
       "type": "single_line_text_field",
-      "value": "40 × 40 × 40 cm"
+      "value": "48 × 45 × 38 cm"
     },
     {
       "ownerId": "gid://shopify/ProductVariant/51159188308187",
       "namespace": "urpick",
       "key": "size_in",
       "type": "single_line_text_field",
-      "value": "15.7 × 15.7 × 15.7 in"
+      "value": "18.9 × 17.7 × 15.0 in"
     },
     {
       "ownerId": "gid://shopify/ProductVariant/51159188308187",
@@ -280,5 +280,5 @@
       "value": "Not yet confirmed for this colour; price placeholder until the supplier confirms."
     }
   ],
-  "descriptionHtml": "<h3>What it solves</h3><p><b>A spot that is theirs.</b> Somewhere to tuck in that is not your chair. Some cats take to a covered bed quickly; others take their time.<br><br><b>Soft where it counts.</b> A removable cushion on the floor and plush trim around the entrance. The supplier says the cushion is machine- or hand-washable; we confirm it on our sample.<br><br><b>Looks like it belongs.</b> Cow print with small ears, horns and a pom-pom. A pet bed you do not have to hide when guests come over.</p><h3>How it works</h3><p>• Enclosed cave with one front opening<br>• Removable cushion, plush entrance trim<br>• Cow Print Edition: cow-print shell with ears, horns and a pom-pom<br>• Green Dinosaur Edition: mint shell with dinosaur spikes and a pom-pom</p><h3>How to use it</h3><p>Put it somewhere quiet, away from doors and foot traffic. Leave it alone for a few days and let your cat find it. A familiar blanket or a treat inside can help; do not place the cat in it. Give it a couple of weeks before deciding.</p><h3>What to expect</h3><p>Every cat has its own preferences and no bed works for every cat. A quiet spot, a slow introduction and patience give the best odds. If it still is not working, the returns policy applies as published.</p><h3>Who it’s for</h3><p>Cats who like an enclosed spot. Three supplier-listed external sizes are in Dimensions &amp; fit below; which size each colour is sold in is confirmed with the catalog.</p><h3>What’s included</h3><p>The cat cave with one removable cushion; the supplier lists no other accessories. The full contents list is confirmed on our sample before ordering opens.</p><h3>Dimensions &amp; fit</h3><table><thead><tr><th>Size</th><th>cm</th><th>in</th></tr></thead><tbody><tr><th scope=\"row\">Medium</th><td>33 × 33 × 33 cm</td><td>13.0 × 13.0 × 13.0 in</td></tr><tr><th scope=\"row\">Large</th><td>36 × 36 × 36 cm</td><td>14.2 × 14.2 × 14.2 in</td></tr><tr><th scope=\"row\">Extra Large</th><td>40 × 40 × 40 cm</td><td>15.7 × 15.7 × 15.7 in</td></tr></tbody></table><p>External size (length × width × height) in the three sizes from the supplier's specification. Dimensions are supplier-stated and have not yet been independently verified; we measure our sample before ordering opens. Which sizes each colour is sold in is confirmed with the product catalog; none is confirmed yet.</p><p><b>External size:</b> Supplier specification, three sizes: Medium 33 × 33 × 33 cm (13 × 13 × 13 in), Large 36 × 36 × 36 cm (14.2 × 14.2 × 14.2 in), Extra Large 40 × 40 × 40 cm (15.7 × 15.7 × 15.7 in). Not yet independently verified; we check them on our sample before ordering opens.<br><b>Usable interior:</b> Not yet measured. The walls are plush over 2 cm sponge, so the usable inside is smaller than the external size; we measure our sample and publish it here.<br><b>Entrance:</b> One front opening with plush trim. Supplier-stated opening: Medium 18 × 12 cm (7.1 × 4.7 in), Large 20 × 15 cm (7.9 × 5.9 in), Extra Large 24 × 21 cm (9.4 × 8.3 in).<br><b>Weight:</b> Product weight not yet stated by the supplier. The supplier's pet-weight guidance is Medium around 7 kg (15 lb), Large around 12 kg (26 lb), Extra Large around 24 kg (53 lb); guidance only, not a fit guarantee.</p><p><b>Finding the right fit.</b> Measure your cat's preferred resting position, curled up and stretched out, and compare it with the external sizes above. Allow some room inside, since these are outer dimensions with padded walls; usable interior measurements follow once we have measured our sample.</p><h3>Materials &amp; care</h3><p><b>Materials:</b> Short plush exterior over 2 cm sponge, PP cotton filling, Oxford fabric bottom with non-slip dots that the supplier describes as waterproof. From the supplier specification.<br><b>Construction:</b> Soft, semi-enclosed cave with one front opening and a single removable cushion; no other accessories are listed by the supplier. Collapsible design: it holds a dome shape but is not rigid, and the opening can slump a little when empty, as seen on our sample.<br><b>Care:</b> The cushion lifts out and can be machine- or hand-washed, according to the supplier. Care for the outer shell is confirmed from the care label before ordering opens.<br><b>Safety:</b> Material safety documentation pending supplier confirmation.</p><h3>Questions</h3><p><b>Will my cat fit?</b> The supplier lists three external sizes, Medium 33 × 33 × 33 cm, Large 36 × 36 × 36 cm and Extra Large 40 × 40 × 40 cm, with front openings of 18 × 12, 20 × 15 and 24 × 21 cm, all in the Dimensions &amp; fit panel above in centimetres and inches. The supplier's own guidance is Medium for cats around 7 kg, Large around 12 kg and Extra Large around 24 kg. These figures have not yet been independently verified and the usable interior is not yet measured, so we do not promise a fit for any particular cat.<br><br><b>What if my cat doesn’t use it?</b> Every cat has its own preferences and no bed works for every cat. A quiet spot, a slow introduction and patience give the best odds. If it still is not working, the returns policy applies as published.<br><br><b>How do I introduce the bed?</b> Put it somewhere quiet, away from doors and foot traffic. Leave it alone for a few days and let your cat find it. A familiar blanket or a treat inside can help; do not place the cat in it. Give it a couple of weeks before deciding.<br><br><b>How do I clean it?</b> The cushion lifts out and can be machine- or hand-washed, according to the supplier. Instructions for the shell itself are confirmed from the care label before ordering opens; until then we suggest spot-cleaning it.<br><br><b>Will it hold its shape?</b> It is a soft cave, not a rigid house: short plush over 2 cm sponge walls with a PP cotton fill. It holds a dome shape with a cat inside, and the opening can slump a little when it is empty, as we saw on our sample. It packs flat for storage.<br><br><b>How long does shipping take?</b> Shipping options, costs, and delivery estimates will be confirmed before ordering opens.<br><br><b>What is the return policy?</b> Proposed 30-day returns for unused items in their original condition. Full terms will be available before ordering opens.</p><h3>Shipping &amp; returns</h3><p>Shipping options, costs, and delivery estimates will be confirmed before ordering opens. Proposed 30-day returns for unused items in their original condition. Full terms will be available before ordering opens.</p>"
+  "descriptionHtml": "<h3>What it solves</h3><p><b>A spot that is theirs.</b> Somewhere to tuck in that is not your chair. Some cats take to a covered bed quickly; others take their time.<br><br><b>Soft where it counts.</b> A removable cushion on the floor and plush trim around the entrance. The supplier says the cushion is machine- or hand-washable; we confirm it on our sample.<br><br><b>Looks like it belongs.</b> Cow print with small ears, horns and a pom-pom. A pet bed you do not have to hide when guests come over.</p><h3>How it works</h3><p>• Enclosed cave with one front opening<br>• Removable cushion, plush entrance trim<br>• Cow Print Edition: cow-print shell with ears, horns and a pom-pom<br>• Green Dinosaur Edition: mint shell with dinosaur spikes and a pom-pom</p><h3>How to use it</h3><p>Put it somewhere quiet, away from doors and foot traffic. Leave it alone for a few days and let your cat find it. A familiar blanket or a treat inside can help; do not place the cat in it. Give it a couple of weeks before deciding.</p><h3>What to expect</h3><p>Every cat has its own preferences and no bed works for every cat. A quiet spot, a slow introduction and patience give the best odds. If it still is not working, the returns policy applies as published.</p><h3>Who it’s for</h3><p>Cats who like an enclosed spot. Three supplier-listed external sizes are in Dimensions &amp; fit below; which size each colour is sold in is confirmed with the catalog.</p><h3>What’s included</h3><p>The cat cave with one removable cushion; the supplier lists no other accessories. The full contents list is confirmed on our sample before ordering opens.</p><h3>Dimensions &amp; fit</h3><table><thead><tr><th>Size</th><th>cm</th><th>in</th></tr></thead><tbody><tr><th scope=\"row\">Medium</th><td>35 × 35 × 31 cm</td><td>13.8 × 13.8 × 12.2 in</td></tr><tr><th scope=\"row\">Large</th><td>43 × 40 × 35 cm</td><td>16.9 × 15.7 × 13.8 in</td></tr><tr><th scope=\"row\">Extra Large</th><td>48 × 45 × 38 cm</td><td>18.9 × 17.7 × 15.0 in</td></tr></tbody></table><p>External size (length × width × height) in the three sizes on the supplier's quotation and order sheet. Our photographed sample is the Extra Large. Dimensions are supplier-stated and have not yet been independently verified; we measure the sample before ordering opens. Which sizes each colour is sold in is confirmed with the product catalog; none is confirmed yet.</p><p><b>External size:</b> Three sizes on the supplier's quotation and order sheet: Medium 35 × 35 × 31 cm (13.8 × 13.8 × 12.2 in), Large 43 × 40 × 35 cm (16.9 × 15.7 × 13.8 in), Extra Large 48 × 45 × 38 cm (18.9 × 17.7 × 15.0 in). Our photographed sample is the Extra Large. Not yet independently verified; we measure it before ordering opens.<br><b>Usable interior:</b> Not yet measured. The walls are plush over 2 cm sponge, so the usable inside is smaller than the external size; we measure our sample and publish it here.<br><b>Entrance:</b> One front opening with plush trim. On our sample the opening is about three quarters of the cave's width and most of its height; the exact measurement follows once we have taped it.<br><b>Weight:</b> Product weight pending supplier confirmation.</p><p><b>Finding the right fit.</b> Measure your cat's preferred resting position, curled up and stretched out, and compare it with the external sizes above. Allow some room inside, since these are outer dimensions with padded walls; usable interior measurements follow once we have measured our sample.</p><h3>Materials &amp; care</h3><p><b>Materials:</b> Short plush exterior over 2 cm sponge, PP cotton filling, Oxford fabric bottom with non-slip dots that the supplier describes as waterproof. From the supplier specification.<br><b>Construction:</b> Soft, semi-enclosed cave with one front opening and a single removable cushion; no other accessories are listed by the supplier. Collapsible design: it holds a dome shape but is not rigid, and the opening can slump a little when empty, as seen on our sample.<br><b>Care:</b> The cushion lifts out and can be machine- or hand-washed, according to the supplier. Care for the outer shell is confirmed from the care label before ordering opens.<br><b>Safety:</b> Material safety documentation pending supplier confirmation.</p><h3>Questions</h3><p><b>Will my cat fit?</b> The supplier's quotation lists three external sizes, Medium 35 × 35 × 31 cm, Large 43 × 40 × 35 cm and Extra Large 48 × 45 × 38 cm, all in the Dimensions &amp; fit panel above in centimetres and inches. The cave in our photos is the Extra Large, and the adult cat in them fills its floor curled up. These figures have not yet been independently verified and the usable interior is not yet measured, so we do not promise a fit for any particular cat.<br><br><b>What if my cat doesn’t use it?</b> Every cat has its own preferences and no bed works for every cat. A quiet spot, a slow introduction and patience give the best odds. If it still is not working, the returns policy applies as published.<br><br><b>How do I introduce the bed?</b> Put it somewhere quiet, away from doors and foot traffic. Leave it alone for a few days and let your cat find it. A familiar blanket or a treat inside can help; do not place the cat in it. Give it a couple of weeks before deciding.<br><br><b>How do I clean it?</b> The cushion lifts out and can be machine- or hand-washed, according to the supplier. Instructions for the shell itself are confirmed from the care label before ordering opens; until then we suggest spot-cleaning it.<br><br><b>Will it hold its shape?</b> It is a soft cave, not a rigid house: short plush over 2 cm sponge walls with a PP cotton fill. It holds a dome shape with a cat inside, and the opening can slump a little when it is empty, as we saw on our sample. It packs flat for storage.<br><br><b>How long does shipping take?</b> Shipping options, costs, and delivery estimates will be confirmed before ordering opens.<br><br><b>What is the return policy?</b> Proposed 30-day returns for unused items in their original condition. Full terms will be available before ordering opens.</p><h3>Shipping &amp; returns</h3><p>Shipping options, costs, and delivery estimates will be confirmed before ordering opens. Proposed 30-day returns for unused items in their original condition. Full terms will be available before ordering opens.</p>"
 }
