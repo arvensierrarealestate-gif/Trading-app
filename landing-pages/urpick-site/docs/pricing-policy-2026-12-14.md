@@ -1,11 +1,13 @@
 # Cat Cave price and shipping policy (locked 14 Dec 2026)
 
-Decision taken by the owner after the research workbook review. Basis: the workbook's sheet 03 conventions with the real quotation price (Large $5.50 at 100–300 pcs), the hooded bed as the logistics analog and a $10 ad cost per order.
+Decision taken by the owner after the research workbook review. Basis: the workbook's sheet 03 conventions with the real quotation price (Extra Large $6.90 at 100–300 pcs), the hooded bed as the logistics analog and a $10 ad cost per order.
+
+**Revision the same evening:** the first lock named the Large. The Alibaba order sheet then showed that both samples, the product in every photo and the one the owner's cat has used, are 48 × 45 × 38 cm, the quotation's Extra Large. The owner moved the launch size to the Extra Large at the same price. Medium and Large are held.
 
 | Item | Decision |
 |---|---|
-| Launch size | Large only. The owner's reasoning: a Large suits small and medium cats as well, so one size covers the range; Medium and Extra Large are held until the Large has sold through its first order. On the site this stays a size choice, not a fit claim, until the interior is measured |
-| Large | $44.99 |
+| Launch size | Extra Large only: the photographed, cat-tested sample. The owner's reasoning from the first lock carries over: one size that suits small and medium cats as well covers the range, and the XL covers it at least as well as the Large would have. Medium and Large are held until the XL has sold through its first order. On the site this stays a size choice, not a fit claim, until the interior is measured |
+| Extra Large | $44.99 |
 | Profit floor | At least 20 percent after-ad margin on revenue per order; profit rolls into the next purchase order |
 | Shipping | Customer-paid, flat $9.99 per order within the United States |
 | Free shipping | No. The model goes negative below about $48 with free shipping |
@@ -20,25 +22,29 @@ Revenue per order is about $52.73 ($44.99 less the discount on half the orders, 
 
 | Set-up | Max ad cost per order for 20 percent |
 |---|---|
-| 3PL lines, carrier $10.99 | about $13 |
-| Fulfilled from home | about $16 |
-| From home, carrier $8.99 | about $18 |
-| Free shipping, from home | about $8.60 (not workable) |
+| 3PL lines, carrier $10.99 | about $11.50 |
+| Fulfilled from home | about $14.70 |
+| From home, carrier $8.99 | about $16.70 |
+| Free shipping, from home | about $4.70 (not workable) |
 
-## Modelled outcome for the Large
+For comparison, the Large at $5.50 would have allowed about $13 with 3PL lines and about $16 from home; the XL costs $1.40 more at the factory and about $0.20 more in duty.
+
+## Modelled outcome for the Extra Large
 
 | Scenario | After-ad profit per order | Margin |
 |---|---|---|
-| $44.99, paid shipping, 3PL lines, carrier $10.99, discount on half the orders | about $13.60 | 26% |
-| plus fulfilment from home | about $16.90 | 32% |
-| plus carrier at $8.99 | about $18.90 | 36% |
-| plus 30% add-on attach | about $21.20 | 40% |
+| $44.99, paid shipping, 3PL lines, carrier $10.99, discount on half the orders | about $12.00 | 23% |
+| plus fulfilment from home | about $15.30 | 29% |
+| from home, carrier at $12.99 (a larger folded parcel may cost more) | about $13.30 | 25% |
+| from home, carrier at $8.99 | about $17.30 | 33% |
+| from home at the listing's sample price of $5.02 instead of the quotation's $6.90 | about $17.40 | 33% |
+| from home at $49.99 | about $19.90 | 35% |
 
-Break-even ad cost per order at $44.99 is about $21. The waitlist launch emails must land the first orders well under that.
+Break-even ad cost per order at $44.99 is about $22 with 3PL lines and about $25 from home. The waitlist launch emails must land the first orders well under that.
 
 ## What is still an assumption
 
-Inbound freight ($3.75 per unit), duty (15 percent placeholder), carrier cost ($10.99, to be replaced by a quote on the folded sample), return reserve ($1.20) and the ad cost ($10). The quotation P-261029 expired on 29 Nov 2026 and is to be reissued at the agreed size chart.
+Inbound freight ($3.75 per unit), duty (15 percent placeholder), carrier cost ($10.99, to be replaced by a quote on the folded sample), return reserve ($1.20) and the ad cost ($10). The quotation P-261029 expired on 29 Nov 2026 and is to be reissued; the order sheet confirmed its size chart, and the gap between the quotation's XL price and the listing's sample price ($3.96 and $5.02) is an open question for the supplier. The carrier figure matters more for the XL than it would have for the Large: the folded parcel is bigger.
 
 ## Where the decision lives
 
@@ -49,5 +55,5 @@ Inbound freight ($3.75 per unit), duty (15 percent placeholder), carrier cost ($
 
 ## To switch on (when ordering opens)
 
-1. Shopify: `productVariantsBulkUpdate` with the Large prices (Medium and Extra Large variants stay unpriced and get hidden or deleted before the product goes Active); Settings → Shipping and delivery → General profile → United States → one flat rate "Standard" $9.99; product status Active; discount `Urpick10off` limited to the waitlist segment.
+1. Shopify: `productVariantsBulkUpdate` with the Extra Large prices (Medium and Large variants stay unpriced and get hidden or deleted before the product goes Active); Settings → Shipping and delivery → General profile → United States → one flat rate "Standard" $9.99; product status Active; discount `Urpick10off` limited to the waitlist segment.
 2. Site: set `price` per size and `variants[].variantId` in the JSON, replace the two shipping sentences with the flat-rate wording, rebuild, update `test_landing.py` / `test_nav.py` wording checks, deploy.
