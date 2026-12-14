@@ -85,6 +85,14 @@ drawers = [
 ]
 description = "".join(f"<h3>{t}</h3><p>{b}</p>" if not b.startswith("<table") else f"<h3>{t}</h3>{b}" for t, b in drawers)
 
+# Locked prices (landing JSON `pricing.bySize`) for productVariantsBulkUpdate; applied only when ordering opens.
+PR = L.get("pricing", {})
+variant_prices = []
+for colour, ids in SH["variantIds"].items():
+    for sz, vid in ids.items():
+        if PR.get("bySize", {}).get(sz) is not None:
+            variant_prices.append({"id": f"gid://shopify/ProductVariant/{vid}", "price": f'{PR["bySize"][sz]:.2f}'})
+
 out = {
     "generated": datetime.date.today().isoformat(),
     "source": "landing/cozy-cat-cave.json",
@@ -95,6 +103,9 @@ out = {
         "3. graphql_mutation: productUpdate(product: {id, descriptionHtml}) with `descriptionHtml`.",
         "4. Leave specs_confirmed false and the product Draft until the supplier signs off one size chart and the price is set.",
     ],
+    "pricing_locked": {"decidedOn": PR.get("decidedOn"), "bySize": PR.get("bySize"), "shipping": PR.get("shipping"), "welcomeDiscount": PR.get("welcomeDiscount"),
+                       "apply_when": "ordering opens: productVariantsBulkUpdate(productId, variants: $variant_prices), then a flat US$9.99 rate in Settings > Shipping and delivery, then status ACTIVE"},
+    "variant_prices": variant_prices,
     "metafields": metafields,
     "descriptionHtml": description,
 }

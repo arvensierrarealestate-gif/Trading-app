@@ -12,6 +12,34 @@
     "3. graphql_mutation: productUpdate(product: {id, descriptionHtml}) with `descriptionHtml`.",
     "4. Leave specs_confirmed false and the product Draft until the supplier signs off one size chart and the price is set."
   ],
+  "pricing_locked": {
+    "decidedOn": "2026-12-14",
+    "bySize": {
+      "l": 44.99
+    },
+    "shipping": {
+      "policy": "customer-paid",
+      "usFlatRate": 9.99,
+      "freeShipping": false,
+      "note": "Flat $9.99 per order within the United States; delivery estimates still pending the carrier quote on the folded sample."
+    },
+    "welcomeDiscount": {
+      "code": "Urpick10off",
+      "percent": 10,
+      "scope": "waitlist subscribers, first order only"
+    },
+    "apply_when": "ordering opens: productVariantsBulkUpdate(productId, variants: $variant_prices), then a flat US$9.99 rate in Settings > Shipping and delivery, then status ACTIVE"
+  },
+  "variant_prices": [
+    {
+      "id": "gid://shopify/ProductVariant/51159188177115",
+      "price": "44.99"
+    },
+    {
+      "id": "gid://shopify/ProductVariant/51159188275419",
+      "price": "44.99"
+    }
+  ],
   "metafields": [
     {
       "ownerId": "gid://shopify/Product/10422837346523",

@@ -466,5 +466,38 @@
       }
     },
     "note": "Colour-level variantId stays null until the catalog confirms which size each colour is sold in; then copy the matching id into variants[].variantId and set price."
+  },
+  "pricing": {
+    "decidedOn": "2026-12-14",
+    "display": false,
+    "note": "Locked by the owner on 14 Dec 2026 from the research workbook's unit-economics model: Large only at launch, $44.99. Not shown on the site until ordering opens; `price` above stays null so nothing is purchasable before then.",
+    "currency": "USD",
+    "launchSizes": [
+      "l"
+    ],
+    "bySize": {
+      "l": 44.99
+    },
+    "notOfferedAtLaunch": {
+      "m": "hold",
+      "xl": "hold"
+    },
+    "marginFloor": 0.2,
+    "marginFloorNote": "At least 20 percent after-ad margin on revenue per order; profit rolls into the next purchase order. At $44.99 with paid shipping this caps ad cost per order at about $13 with 3PL lines or about $16 fulfilled from home.",
+    "compareAt": null,
+    "shipping": {
+      "policy": "customer-paid",
+      "usFlatRate": 9.99,
+      "freeShipping": false,
+      "note": "Flat $9.99 per order within the United States; delivery estimates still pending the carrier quote on the folded sample."
+    },
+    "welcomeDiscount": {
+      "code": "Urpick10off",
+      "percent": 10,
+      "scope": "waitlist subscribers, first order only"
+    },
+    "returns": "Proposed 30-day returns for unused items in their original condition.",
+    "basis": "Workbook conventions: Large after-ad contribution about $13.60 per order (26 percent) at $44.99 with paid shipping, a $10 ad cost and the discount on half the orders; about $17 (32 percent) fulfilled from home. Free shipping drops it to 17 percent.",
+    "launchSizeReason": "Owner, 14 Dec 2026: a Large suits small and medium cats as well, so one size covers the range. Not a fit claim on the site until the interior is measured."
   }
 }

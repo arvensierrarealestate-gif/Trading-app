@@ -21,9 +21,19 @@ deploy = "--deploy" in sys.argv
 photos = sorted(glob.glob(os.path.join(ROOT, "assets", "photos", "*.jpg")))
 rules = []
 import json
+
+def public_cfg(cfg):
+    """Strip internal-only blocks before a config is embedded in a public page.
+    `pricing` holds the locked launch prices; it stays out of the HTML until `pricing.display` is true."""
+    cfg = dict(cfg)
+    pr = cfg.get("pricing")
+    if isinstance(pr, dict) and not pr.get("display"):
+        cfg.pop("pricing", None)
+    return cfg
+
 _landing_cfgs = {}
 for _cp in sorted(glob.glob(os.path.join(ROOT, "landing", "*.json"))):
-    _c = json.load(open(_cp, encoding="utf-8")); _landing_cfgs[_c["slug"]] = _c
+    _c = public_cfg(json.load(open(_cp, encoding="utf-8"))); _landing_cfgs[_c["slug"]] = _c
 src = src.replace("{{LANDING_PRODUCTS_JSON}}", json.dumps(_landing_cfgs, ensure_ascii=False).replace("</", "<\\/"))
 for path in photos:
     name = os.path.splitext(os.path.basename(path))[0]
@@ -95,7 +105,7 @@ landing_pages = []
 if os.path.exists(landing_tpl):
     tpl = open(landing_tpl, encoding="utf-8").read()
     for cfg_path in sorted(glob.glob(os.path.join(ROOT, "landing", "*.json"))):
-        cfg = json.load(open(cfg_path, encoding="utf-8"))
+        cfg = public_cfg(json.load(open(cfg_path, encoding="utf-8")))
         def render(base):
             page = tpl.replace("{{PRODUCT_JSON}}", json.dumps(cfg, ensure_ascii=False).replace("</", "<\\/"))
             desc = cfg["angles"][cfg["defaultAngle"]]["sub"]
