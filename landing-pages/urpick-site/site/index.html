@@ -125,14 +125,20 @@
   .page .body .updated { font-size: .8125rem; color: var(--taupe); }
 
   /* hero */
-  .hero > .container { display: grid; align-items: center; gap: 2.5rem; padding-block: 3rem; }
+  /* Full-bleed hero (15 Dec): the household photo fills the whole section, centred copy sits over it on a sage veil. */
+  .hero { position: relative; isolation: isolate; overflow: hidden; background: var(--sage-deep); color: #fff; }
+  .hero .bg { position: absolute; inset: 0; z-index: -2; margin: 0; } .hero .bg img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; display: block; }
+  .hero .veil { position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(47,74,58,.58) 0%, rgba(47,74,58,.40) 55%, rgba(31,42,36,.52) 100%); }
+  .hero .veil::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse 46% 58% at 50% 42%, rgba(31,42,36,.34), transparent 70%); }
+  .hero > .container { display: grid; place-items: center; min-height: clamp(32rem, 82vh, 50rem); padding-block: 4rem; }
   .hero .copy { text-align: center; max-width: 46rem; margin-inline: auto; } .hero .sub { margin-inline: auto; }
-  .hero h1 { font-size: 2.6rem; line-height: 1.02; margin-top: 1rem; } @media (min-width: 640px) { .hero h1 { font-size: 3.75rem; } } @media (min-width: 1024px) { .hero h1 { font-size: 4.25rem; } }
-  .hero .sub { margin-top: 1.5rem; max-width: 36rem; font-size: 1.125rem; color: var(--taupe); line-height: 1.7; }
+  .hero .eyebrow { color: rgba(255,255,255,.88); }
+  .hero h1 { font-size: 2.6rem; line-height: 1.02; margin-top: 1rem; color: #fff; text-shadow: 0 2px 24px rgba(0,0,0,.25); } @media (min-width: 640px) { .hero h1 { font-size: 3.75rem; } } @media (min-width: 1024px) { .hero h1 { font-size: 4.25rem; } }
+  .hero .sub { margin-top: 1.5rem; max-width: 36rem; font-size: 1.125rem; color: rgba(255,255,255,.92); line-height: 1.7; text-shadow: 0 1px 12px rgba(0,0,0,.25); }
   .hero .ctas { margin-top: 2rem; display: flex; flex-direction: column; gap: .75rem; align-items: center; } @media (min-width: 640px) { .hero .ctas { flex-direction: row; justify-content: center; gap: 1.25rem; } }
-  .hero .ph { aspect-ratio: 16 / 9; box-shadow: var(--shadow-card); }   /* the photo's own 1600x900 frame: shown whole, never cropped */
-  .hero .ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
-  @media (min-width: 1024px) { .hero > .container { gap: 3.5rem; padding-block: 4.5rem 5rem; } .hero h1 { font-size: 4.5rem; } }
+  .hero .textlink { color: #fff; } .hero .textlink:hover { border-bottom-color: #fff; } .hero .textlink:focus-visible { outline-color: #fff; }
+  .hero .hero-cap { position: absolute; left: 1rem; right: 1rem; bottom: 1rem; z-index: 1; border-radius: .5rem; background: rgba(255,255,255,.72); padding: .5rem .75rem; font-size: 11px; line-height: 1.4; color: var(--taupe); backdrop-filter: blur(6px); } .hero .hero-cap b { color: var(--ink); font-weight: 600; } body:not(.notes) .hero .hero-cap { display: none; }
+  @media (min-width: 1024px) { .hero > .container { min-height: clamp(36rem, 86vh, 54rem); padding-block: 5rem; } .hero h1 { font-size: 4.5rem; } }
 
   /* benefit strip */
 
@@ -609,10 +615,10 @@
         <a href="#how-we-work" class="textlink">How we choose <span aria-hidden="true">↓</span></a>
       </div>
     </div>
-    <div class="visual">
-      <div class="ph hero-still"><img src="assets/photos/hero-household.jpg" width="1600" height="900" alt="A golden retriever and two cats resting together on a rug in a bright living room" fetchpriority="high" decoding="async"><span class="cap"><b>Photo · 16/9</b> — hero still (15 Dec): household photo B, enhanced (levels, warm shift, sharpen). Replaced the muted video loop; generated lifestyle image, not a customer photo. Swap for a real household photo when one exists.</span></div>
-    </div>
   </div>
+  <figure class="bg hero-still"><img src="assets/photos/hero-household.jpg" width="1600" height="900" alt="A golden retriever and two cats resting together on a rug in a bright living room" fetchpriority="high" decoding="async"></figure>
+  <div class="veil" aria-hidden="true"></div>
+  <span class="hero-cap"><b>Photo · full-bleed</b> — hero still (15 Dec): household photo B, enhanced (levels, warm shift, sharpen). Replaced the muted video loop; generated lifestyle image, not a customer photo. Swap for a real household photo when one exists.</span>
 </section>
 
 <!-- USE CASES -->
