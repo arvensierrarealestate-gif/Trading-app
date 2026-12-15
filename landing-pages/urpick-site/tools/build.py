@@ -76,11 +76,11 @@ head = f"""<!doctype html>
 <meta name="description" content="UrPick — everyday essentials for pets and the people who love them. Coming soon.">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="Everyday essentials for pets and the people who love them.">
-<meta property="og:image" content="{SITE_URL}/assets/photos/hero-family.jpg">
+<meta property="og:image" content="{SITE_URL}/assets/photos/hero-household.jpg">
 <meta property="og:url" content="{SITE_URL}/">
 <link rel="canonical" href="{SITE_URL}/">
 {META_TAG}<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preload" as="video" href="assets/video/hero-loop.mp4" type="video/mp4">
+<link rel="preload" as="image" href="assets/photos/hero-household.jpg" fetchpriority="high">
 </head>
 <body>
 """
@@ -109,8 +109,8 @@ if os.path.exists(landing_tpl):
         def render(base):
             page = tpl.replace("{{PRODUCT_JSON}}", json.dumps(cfg, ensure_ascii=False).replace("</", "<\\/"))
             desc = cfg["angles"][cfg["defaultAngle"]]["sub"]
-            og = (base + cfg["media"]["hero"]["src"]) if cfg["media"]["hero"].get("src") else base + "/assets/video/hero-loop-poster.jpg"
-            og = (SITE_URL + cfg["media"]["hero"]["src"]) if cfg["media"]["hero"].get("src") else SITE_URL + "/assets/video/hero-loop-poster.jpg"
+            og = (base + cfg["media"]["hero"]["src"]) if cfg["media"]["hero"].get("src") else base + "/assets/photos/hero-household.jpg"
+            og = (SITE_URL + cfg["media"]["hero"]["src"]) if cfg["media"]["hero"].get("src") else SITE_URL + "/assets/photos/hero-household.jpg"
             return (page.replace("{{TITLE}}", f'{cfg["name"]} · {cfg["brand"]}').replace("{{DESCRIPTION}}", desc)
                         .replace("{{OG_IMAGE}}", og).replace("{{CANONICAL}}", SITE_URL + cfg["route"]).replace("{{META_TAG}}", META_TAG).replace("{{BASE}}", base))
         out_dir = os.path.join(site, "products", cfg["slug"]); os.makedirs(out_dir, exist_ok=True)
