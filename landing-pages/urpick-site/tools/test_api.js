@@ -79,6 +79,22 @@ global.fetch = async (url, opts) => {
   r = await call("POST", { email: "pat@example.com", consent: true, source: "welcome-popup" });
   check("offer already used (tag): not eligible with the used reason", r.json.eligible === false && /already used/.test(r.json.reason));
 
+  // Per-ad-variation and edition tags (Shopify segments filter on tags, not notes)
+  calls = []; scenario = {};
+  r = await call("POST", { email: "new@example.com", consent: true, source: "newsletter", edition: "Green-Dino", utm_source: "Meta", utm_campaign: "catcave waitlist", utm_content: "cta4-catname", utm_medium: "paid" });
+  let cc = calls.find((c) => /customerCreate/.test(c.query));
+  check("edition + utm tags: edition:green-dino, utm:meta, camp:catcave-waitlist, ad:cta4-catname; no medium tag", cc && ["edition:green-dino", "utm:meta", "camp:catcave-waitlist", "ad:cta4-catname"].every((t) => cc.variables.input.tags.indexOf(t) > -1) && !cc.variables.input.tags.some((t) => /paid/.test(t)) && /edition=green-dino/.test(cc.variables.input.note), cc && JSON.stringify(cc.variables.input.tags));
+  calls = []; scenario = {};
+  r = await call("POST", { email: "new2@example.com", consent: true, source: "waitlist", product: "urpick-cat-cave", variant: "cow-print", utm_content: "<script>alert(1)</script>".repeat(5) });
+  cc = calls.find((c) => /customerCreate/.test(c.query));
+  check("edition derived from the landing variant; utm_content sanitised to a short slug", cc && cc.variables.input.tags.indexOf("edition:cow-print") > -1 && cc.variables.input.tags.some((t) => /^ad:[a-z0-9._-]{1,40}$/.test(t)) && !cc.variables.input.tags.some((t) => /[<>]/.test(t)), cc && JSON.stringify(cc.variables.input.tags));
+  calls = []; scenario = {};
+  r = await call("POST", { email: "new3@example.com", consent: true, source: "newsletter", edition: "purple-unicorn", variant: "yellow-dots" });
+  cc = calls.find((c) => /customerCreate/.test(c.query));
+  check("unknown edition or variant: no edition tag at all", cc && !cc.variables.input.tags.some((t) => /^edition:/.test(t)), cc && JSON.stringify(cc.variables.input.tags));
+  const I = handler._internals;
+  check("slug(): lower-case, safe characters, capped at 40", I.slug("  Hello World! ÄÖ  ") === "hello-world" && I.slug("x".repeat(80)).length === 40 && I.editionOf({ variant: "green-dino-xl" }) === "green-dino" && I.editionOf({ edition: "cow print" }) === "cow-print" && I.editionOf({}) === null);
+
   calls = []; scenario = {};
   r = await call("POST", { email: "w@example.com", consent: true, source: "waitlist", product: "urpick-cat-cave", variant: "cow-print", qty: 2, ttclid: "t1" });
   const c2 = calls.find((c) => /customerCreate/.test(c.query));

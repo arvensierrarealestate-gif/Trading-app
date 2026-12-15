@@ -740,6 +740,11 @@
           <label class="chip"><input type="checkbox" name="pet" value="cat" id="petCat"> I have a cat</label>
           <label class="chip"><input type="checkbox" name="pet" value="other" id="petOther"> I have another pet</label>
         </div>
+        <div class="chips" aria-label="Which Cat Cave would you pick? (optional)">
+          <label class="chip"><input type="radio" name="edition" value="cow-print" id="edCow"> Cow Print cave</label>
+          <label class="chip"><input type="radio" name="edition" value="green-dino" id="edDino"> Green Dino cave</label>
+          <label class="chip"><input type="radio" name="edition" value="" id="edUnsure"> Not sure yet</label>
+        </div>
         <div class="row">
           <label for="newsEmail" style="position:absolute;left:-9999px">Email address</label>
           <input id="newsEmail" type="email" required placeholder="you@example.com" autocomplete="email">
@@ -1834,12 +1839,13 @@
       if (!email.value || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email.value)) { email.focus(); email.setAttribute("aria-invalid", "true"); return; }
       email.removeAttribute("aria-invalid"); ok.style.display = "none"; ok.classList.remove("err"); if (btn) btn.disabled = true;
       var pets = Array.prototype.slice.call(form.querySelectorAll('input[name="pet"]:checked')).map(function (c) { return c.value; });
-      subscribeEmail({ email: email.value.trim().toLowerCase(), source: "newsletter", pets: pets }).then(function (res) {
+      var edEl = form.querySelector('input[name="edition"]:checked'), edition = edEl && edEl.value ? edEl.value : undefined;   // optional: which cave they would pick
+      subscribeEmail({ email: email.value.trim().toLowerCase(), source: "newsletter", pets: pets, edition: edition }).then(function (res) {
         if (btn) btn.disabled = false;
         if (res.network) { ok.textContent = "We couldn\u2019t reach the server. Please check your connection and try again."; ok.classList.add("err"); ok.style.display = "block"; return; }
         if (!res.ok && !res.offline) { ok.textContent = res.reason || "Something went wrong. Please try again."; ok.classList.add("err"); ok.style.display = "block"; return; }
         ok.textContent = res.offline ? "Thanks, you\u2019re on the list. We\u2019ll email you as soon as the mailing list is connected." : okText; ok.style.display = "block";
-        if (res.offline) { try { var l = JSON.parse(localStorage.getItem("urpick_newsletter_v1") || "[]"); l.push({ email: email.value.trim().toLowerCase(), pets: pets, at: Date.now() }); localStorage.setItem("urpick_newsletter_v1", JSON.stringify(l)); } catch (e) {} }
+        if (res.offline) { try { var l = JSON.parse(localStorage.getItem("urpick_newsletter_v1") || "[]"); l.push({ email: email.value.trim().toLowerCase(), pets: pets, edition: edition, at: Date.now() }); localStorage.setItem("urpick_newsletter_v1", JSON.stringify(l)); } catch (e) {} }
         if (window.dataLayer) window.dataLayer.push({ event: "waitlist_submit", form: formId, sent: !!res.ok });
       });
     });

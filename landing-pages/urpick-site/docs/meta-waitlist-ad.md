@@ -47,3 +47,25 @@ Built from the competitor read: the contrast structure (Cattasaurus's one benefi
 - Ad 4 · Contrast · 9:16 Stories/Reels · real photo (door).
 - Ad 5 · Hideaway · 1:1 · split layout.
 Ads Manager: add each as a separate ad in the same ad set with the matching angle link (`utm_content=static-contrast`, `static-hideaway`, `static-privacy`) so statics can be compared with the video.
+
+## UGC cut and CTA variations (15 Dec 2026)
+
+Footage: five real phone clips of the owner's cat in the Cow Print Extra Large sample. Draft v3 (22.5 s, 9:16, captions, Arcads voice "Sandra", acoustic bed) is on hold pending the owner's approval. Arcads project: brand "UrPick", project "Cozy Cat Cave UGC waitlist ad".
+
+Five closes drafted; the first six seconds of each ad stay identical, only the close changes. One link per variation so the signup carries the variation into Shopify:
+
+| # | Close (voice) | Caption | Meta button | Link |
+|---|---|---|---|---|
+| 1 | Cozy Cat Cave, by UrPick. Join the waitlist at UrPick dot shop. | Cozy Cat Cave by UrPick / Join the waitlist at urpick.shop | Sign up | https://urpick.shop/?utm_source=meta&utm_medium=paid&utm_campaign=catcave-waitlist&utm_content=cta1-join |
+| 2 | Cozy Cat Cave, by UrPick. We're opening orders soon. Join the waitlist and you'll hear first. | Opening soon / Be first to hear at urpick.shop | Sign up | https://urpick.shop/?utm_source=meta&utm_medium=paid&utm_campaign=catcave-waitlist&utm_content=cta2-first |
+| 3 | Cow Print or Green Dino. Tell us which one you'd choose at UrPick dot shop. | Cow Print or Green Dino? / Pick yours on the waitlist | Learn more | https://urpick.shop/?utm_source=meta&utm_medium=paid&utm_campaign=catcave-waitlist&utm_content=cta3-edition |
+| 4 | Put your cat's name on the list. UrPick dot shop. | Add your cat to the list / urpick.shop | Sign up | https://urpick.shop/?utm_source=meta&utm_medium=paid&utm_campaign=catcave-waitlist&utm_content=cta4-catname |
+| 5 | Where does your cat actually sleep? If the answer is "anywhere but the bed you bought", the waitlist is at UrPick dot shop. | Where does your cat actually sleep? / Waitlist at urpick.shop | Learn more | https://urpick.shop/?utm_source=meta&utm_medium=paid&utm_campaign=catcave-waitlist&utm_content=cta5-question |
+
+"Soon" in #2 is used without a date and must stay that way. #3 depends on the edition choice on the form (below). #4 collects no name; "put your cat's name on the list" is the invitation, the form still asks only for an email.
+
+### Reading the result in Shopify
+`api/subscribe.js` now writes filterable tags as well as the note: `ad:<utm_content>` (the variation), `camp:<utm_campaign>`, `utm:<utm_source>` and `edition:<cow-print|green-dino>`. In Shopify admin → Customers → Segments, a filter such as `customer_tags CONTAINS 'ad:cta4-catname'` counts the signups per variation, and `customer_tags CONTAINS 'edition:green-dino'` shows edition demand before the purchase order is placed.
+
+### Edition choice on the website form
+The "Join the UrPick pack" form on urpick.shop has an optional second chip row: Cow Print cave, Green Dino cave, Not sure yet. Nothing is pre-selected and the field is not required. The Cat Cave landing page already sends the selected edition with its waitlist signup.
