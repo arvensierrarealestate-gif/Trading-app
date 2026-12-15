@@ -6,8 +6,11 @@
 // It never decides prices, never creates discounts and never exposes the Admin token to the browser.
 //
 // Request:  POST JSON { email, consent: true, source: "welcome-popup" | "newsletter" | "waitlist",
-//                       percent?, product?, variant?, qty?, pets?, utm_source?, utm_medium?, utm_campaign?,
+//                       percent?, product?, variant?, edition?, qty?, pets?, utm_source?, utm_medium?, utm_campaign?,
 //                       utm_content?, utm_term?, fbclid?, ttclid?, landing? }
+// Tags written to the customer (filterable in Shopify segments): urpick-website, src:<source>, waitlist:<product>,
+//   edition:<cow-print|green-dino> (from `edition`, or the variant id), utm:<utm_source>, camp:<utm_campaign>,
+//   ad:<utm_content> (the per-ad-variation tag), pet:<cat|dog|other>, welcome10. The full attribution stays in the note.
 // Response: 200 { ok: true, eligible: boolean, reason?: string, existing: boolean, subscribed: true }
 //           400 { ok: false, error: "invalid_email" | "invalid_source" | "consent_required", reason }
 //           405 { ok: false, error: "method_not_allowed" }
@@ -118,14 +121,23 @@ function attributionNote(b) {
   const parts = keys.filter((k) => b[k]).map((k) => `${k}=${String(b[k]).slice(0, 120)}`);
   if (b.product) parts.push(`product=${String(b.product).slice(0, 60)}`);
   if (b.variant) parts.push(`variant=${String(b.variant).slice(0, 60)}`);
+  const ed = editionOf(b); if (ed) parts.push(`edition=${ed}`);
   if (b.qty) parts.push(`qty=${parseInt(b.qty, 10) || 1}`);
   if (Array.isArray(b.pets) && b.pets.length) parts.push(`pets=${b.pets.map((p) => String(p).slice(0, 20)).join("+")}`);
   return parts.length ? `UrPick website signup (${b.source}) · ${parts.join(" · ")}` : `UrPick website signup (${b.source})`;
 }
 
+const EDITIONS = ["cow-print", "green-dino"];   // launch editions; anything else is ignored, never tagged
+function slug(v, max) { return String(v == null ? "" : v).trim().toLowerCase().replace(/[^a-z0-9._-]+/g, "-").replace(/^-+|-+$/g, "").slice(0, max || 40); }
+function editionOf(b) {
+  const e = slug(b.edition, 20); if (EDITIONS.indexOf(e) > -1) return e;
+  const v = slug(b.variant, 60); return EDITIONS.find((x) => v === x || v.indexOf(x + "-") === 0) || null;
+}
 function tagsFor(b, eligible) {
   const t = [SITE_TAG, "src:" + b.source];
   if (b.product) t.push("waitlist:" + String(b.product).slice(0, 60));
+  const ed = editionOf(b); if (ed) t.push("edition:" + ed);
+  [["utm_source", "utm:"], ["utm_campaign", "camp:"], ["utm_content", "ad:"]].forEach(([k, pre]) => { const v = slug(b[k]); if (v) t.push(pre + v); });
   if (Array.isArray(b.pets)) b.pets.forEach((p) => { const v = String(p).slice(0, 20); if (/^[a-z]+$/.test(v)) t.push("pet:" + v); });
   if (eligible) t.push(OFFER_TAG);
   return t;
@@ -230,4 +242,4 @@ async function handler(req, res) {
 }
 
 module.exports = handler;
-module.exports._internals = { tagsFor, attributionNote, EMAIL_RE, _resetTokenCache: () => { tokenCache = { value: null, expiresAt: 0, ttl: 0 }; }, _ageToken: (msLeft) => { if (tokenCache.value) tokenCache.expiresAt = Date.now() + msLeft; } };
+module.exports._internals = { tagsFor, attributionNote, editionOf, slug, EMAIL_RE, _resetTokenCache: () => { tokenCache = { value: null, expiresAt: 0, ttl: 0 }; }, _ageToken: (msLeft) => { if (tokenCache.value) tokenCache.expiresAt = Date.now() + msLeft; } };
