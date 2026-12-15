@@ -50,7 +50,7 @@ Ads Manager: add each as a separate ad in the same ad set with the matching angl
 
 ## UGC cut and CTA variations (15 Dec 2026)
 
-Footage: five real phone clips of the owner's cat in the Cow Print Extra Large sample. Draft v3 (22.5 s, 9:16, captions, Arcads voice "Sandra", acoustic bed) is on hold pending the owner's approval. Arcads project: brand "UrPick", project "Cozy Cat Cave UGC waitlist ad".
+Footage: five real phone clips of the owner's cat in the Cow Print Extra Large sample. Draft v3 (22.5 s, 9:16, captions, Arcads voice "Sandra", acoustic bed) was **approved by the owner on 15 Dec 2026**. Four finals were cut the same day for the first test: CTA 1 and CTA 4, each in the Sandra and Judy voices, identical for the first 16.5 seconds. Files are named `catcave-ugc-cta<1|4>-<sandra|judy>.mp4` and are held outside this repository (owner's download plus the Arcads project for the voice and music assets). Upload each with its own link from the table below; the voice is not in the link, so note it in the ad name in Ads Manager (for example `cta1-sandra`). Arcads project: brand "UrPick", project "Cozy Cat Cave UGC waitlist ad".
 
 Five closes drafted; the first six seconds of each ad stay identical, only the close changes. One link per variation so the signup carries the variation into Shopify:
 
