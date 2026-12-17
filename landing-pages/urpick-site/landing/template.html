@@ -313,7 +313,7 @@ var BASE = "{{BASE}}";
     $("heroWatch").addEventListener("click", function () { track("video_open", { video: angle.video }); adv.scrollIntoView({ behavior: "smooth", block: "center" }); startAd(); });
     if (v.caption) { $("adCaption").hidden = false; $("adCaption").textContent = v.caption; }
   } else { adv.classList.add("empty"); adv.setAttribute("role", "img"); adv.setAttribute("aria-label", (v && v.title ? v.title : "Ad video") + " (placeholder, footage pending)"); adv.innerHTML = esc(v ? v.label : "Ad video") + "<br><small style='font-weight:500;text-transform:none;letter-spacing:0'>Footage not supplied yet</small>"; $("heroWatch").hidden = true; }
-  $("heroWatch").querySelector("span").textContent = (angleKey === "education" || angleKey === "product") ? "Watch the video" : "Watch Bruce’s Story";
+  $("heroWatch").querySelector("span").textContent = (angleKey === "education" || angleKey === "product" || angleKey === "box") ? "Watch the video" : "Watch Bruce’s Story";
 
   // ── 2. Gallery (shared by every angle; photos follow the selected design) ──
   var confirmed = CONFIG.variants.filter(function (x) { return x.status === "hero" || x.available; }), unconfirmed = CONFIG.variants.length - confirmed.length;

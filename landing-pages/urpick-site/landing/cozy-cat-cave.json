@@ -223,6 +223,16 @@
       "disclosure": "AI-generated advertising concept showing the green dinosaur edition. Not a customer testimonial and not evidence of Bruce using the physical product.",
       "caption": "",
       "tag": "AI-generated ad concept"
+    },
+    "boxVideo": {
+      "src": "/assets/video/ad03-box-draft.mp4",
+      "poster": "/assets/video/ad03-box-draft-poster.jpg",
+      "portrait": true,
+      "title": "The box or the bed",
+      "label": "Ad 03 · real footage, draft",
+      "disclosure": "Real footage of the owner's cat in the Cow Print cave, draft edit. The final 30-second cut replaces this once the reshoot clips are in. Not a customer testimonial.",
+      "caption": "",
+      "tag": "Draft · real footage"
     }
   },
   "angles": {
@@ -269,6 +279,15 @@
       "sub": "One front opening, a removable cushion and plush entrance trim. Dimensions, materials and care below come from the supplier specification and are checked on our sample.",
       "media": "hero",
       "video": "demoVideo",
+      "variant": "cow-print"
+    },
+    "box": {
+      "format": "M02 UGC / real footage",
+      "eyebrow": "Does your cat pick the box over the bed?",
+      "headline": "The Box Beat Every Bed. Then He Picked This One.",
+      "sub": "A plush hideaway with a roof over his head and a cushion that lifts out to wash. Sizes are supplier-stated and listed below; the real-footage ad shows the Cow Print edition.",
+      "media": "hero",
+      "video": "boxVideo",
       "variant": "cow-print"
     }
   },
