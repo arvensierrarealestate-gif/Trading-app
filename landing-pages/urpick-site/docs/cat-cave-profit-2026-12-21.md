@@ -41,3 +41,19 @@ Units to recover the investment, from home at the XL economics: about 47 orders 
 ## Recommendation
 
 Take Option B's structure but ask for a 100-unit version weighted to the XL (for example 50 XL, 30 L, 20 M, or 60 XL and 40 L) so the first order carries the launch size, keeps the investment near $900 and still tests two sizes. Confirm duties in writing, get the folded-parcel carrier quote, and hold the price at $44.99.
+
+## Decision 21 Dec: first order is 100 Extra Large
+
+The owner chose a 100-piece XL-only first order. The quotation has no XL-only line, so the shipping below is an estimate until the supplier re-quotes; product cost is 100 × $6.58 = $658.00. Gross margin is on the discounted product price, net margin on revenue per order (product plus $9.99 shipping), from home, $10 ad per order.
+
+| Shipping basis | Shipping per unit | Landed per unit | Investment | Revenue (100 sold) | Gross profit | Net after ads | Net per order | Orders to recover investment |
+|---|---|---|---|---|---|---|---|---|
+| Option A's per-unit rate | $3.41 | $9.99 | $998.88 | $5,273 | $3,275 (77%) | $1,872 (36%) | $18.72 | 54 |
+| Option B's allocation (base case) | $3.69 | $10.27 | $1,027.23 | $5,273 | $3,247 (76%) | $1,844 (35%) | $18.44 | 56 |
+| XL volume premium, assumed | $4.50 | $11.08 | $1,108.00 | $5,273 | $3,166 (74%) | $1,763 (33%) | $17.63 | 63 |
+
+Sensitivity on the base case, per order: duties billed separately at 15 percent $17.45 (33%); carrier $12.99 instead of $10.99 $16.44 (31%); ad cost $20 $8.44 (16%, below the floor); ad cost $25 $3.44.
+
+Sell-through on the base case: 100 sold returns $817 above the investment; 80 sold $448 with 20 units ($205 of stock) left; 70 sold $263 with 30 units left; 56 sold is break-even.
+
+To request from the supplier before paying (owner sends, not Claude): an XL-only shipping line for 100 pieces, duties and clearance confirmed as included on the pro forma invoice, production lead time, and the folded carton dimensions and weight for the carrier quote.
