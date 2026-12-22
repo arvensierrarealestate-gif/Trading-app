@@ -68,9 +68,9 @@
   ],
   "highlightsNote": "From the supplier specification. Dimensions are checked against our sample before launch.",
   "specs": {
-    "external": "Three sizes on the supplier's quotation and order sheet: Medium 35 × 35 × 31 cm (13.8 × 13.8 × 12.2 in), Large 43 × 40 × 35 cm (16.9 × 15.7 × 13.8 in), Extra Large 48 × 45 × 38 cm (18.9 × 17.7 × 15.0 in). Our photographed sample is the Extra Large. The outer sizes are supplier-stated; the inside measurements below are our own.",
-    "interior": "Measured on our Cow Print Extra Large sample: about 33 cm (13 in) across the cushion inside the opening, and about 33 cm (13 in) from the top of the opening down to the cushion and out to the front edge. The walls are plush over 2 cm sponge, so the usable inside is smaller than the external size. The tape photos are in the gallery.",
-    "entrance": "One front opening with plush trim, about three quarters of the cave's width. The padded base wall under the opening is about 8.5 cm (3.3 in) high on our sample, so a cat steps over a low lip rather than through a door.",
+    "external": "Three sizes on the supplier's quotation and order sheet: Medium 35 × 35 × 31 cm (13.8 × 13.8 × 12.2 in), Large 43 × 40 × 35 cm (16.9 × 15.7 × 13.8 in), Extra Large 48 × 45 × 38 cm (18.9 × 17.7 × 15.0 in). Our photographed sample is the Extra Large. Not yet independently verified; we measure it before ordering opens.",
+    "interior": "Not yet measured. The walls are plush over 2 cm sponge, so the usable inside is smaller than the external size; we measure our sample and publish it here.",
+    "entrance": "One front opening with plush trim. On our sample the opening is about three quarters of the cave's width and most of its height; the exact measurement follows once we have taped it.",
     "weight": "Product weight pending supplier confirmation.",
     "materials": "Short plush exterior over 2 cm sponge, PP cotton filling, Oxford fabric bottom with non-slip dots that the supplier describes as waterproof. From the supplier specification.",
     "construction": "Soft, semi-enclosed cave with one front opening and a single removable cushion; no other accessories are listed by the supplier. Collapsible design: it holds a dome shape but is not rigid, and the opening can slump a little when empty, as seen on our sample.",
@@ -177,42 +177,6 @@
           "cow-print": "/assets/photos/cat-cave-cow-inuse-thumb.jpg"
         },
         "note": "Real photo of the Cow Print edition, Extra Large sample, with a cat inside; the Green Dinosaur edition has not been photographed in use yet.",
-        "optional": true
-      },
-      {
-        "label": "Measured: inside width",
-        "alt": "Tape measure laid across the cushion inside the cow-print cave's opening, reading about 33 cm from rim to rim",
-        "src": {
-          "cow-print": "/assets/photos/cat-cave-cow-measure-width.jpg"
-        },
-        "thumb": {
-          "cow-print": "/assets/photos/cat-cave-cow-measure-width-thumb.jpg"
-        },
-        "note": "Tape measurement on our own Cow Print Extra Large sample, 22 Dec 2026.",
-        "optional": true
-      },
-      {
-        "label": "Measured: opening to front",
-        "alt": "Tape measure hooked on the top of the cave's opening, running down to the cushion and out to the front edge, reading about 33 cm",
-        "src": {
-          "cow-print": "/assets/photos/cat-cave-cow-measure-opening.jpg"
-        },
-        "thumb": {
-          "cow-print": "/assets/photos/cat-cave-cow-measure-opening-thumb.jpg"
-        },
-        "note": "Tape measurement on our own Cow Print Extra Large sample, 22 Dec 2026.",
-        "optional": true
-      },
-      {
-        "label": "Measured: base wall",
-        "alt": "Tape measure held against the outside of the cow-print base under the opening, reading about 8.5 cm from the table to the plush trim",
-        "src": {
-          "cow-print": "/assets/photos/cat-cave-cow-measure-base.jpg"
-        },
-        "thumb": {
-          "cow-print": "/assets/photos/cat-cave-cow-measure-base-thumb.jpg"
-        },
-        "note": "Tape measurement on our own Cow Print Extra Large sample, 22 Dec 2026.",
         "optional": true
       }
     ],
@@ -321,7 +285,7 @@
       "format": "M02 UGC / real footage",
       "eyebrow": "Does your cat pick the box over the bed?",
       "headline": "The Box Beat Every Bed. Then He Picked This One.",
-      "sub": "A plush hideaway with a roof over his head and a cushion that lifts out to wash. Outer sizes are supplier-stated; the inside is measured on our sample and listed below; the real-footage ad shows the Cow Print edition.",
+      "sub": "A plush hideaway with a roof over his head and a cushion that lifts out to wash. Sizes are supplier-stated and listed below; the real-footage ad shows the Cow Print edition.",
       "media": "hero",
       "video": "boxVideo",
       "variant": "cow-print"
@@ -352,7 +316,7 @@
     {
       "id": "fit",
       "q": "Will my cat fit?",
-      "a": "We measured our Cow Print Extra Large sample: about 33 cm (13 in) across the cushion inside the opening, about 33 cm from the top of the opening down to the cushion and out to the front edge, and a base wall of about 8.5 cm (3.3 in) to step over. The tape photos are in the gallery and the figures are in the Dimensions & fit panel. The supplier lists three external sizes, Medium 35 × 35 × 31 cm, Large 43 × 40 × 35 cm and Extra Large 48 × 45 × 38 cm; those outer figures are the supplier's. The adult cat in our photos fills the Extra Large floor curled up. Every cat is different, so we do not promise a fit for any particular cat."
+      "a": "The supplier's quotation lists three external sizes, Medium 35 × 35 × 31 cm, Large 43 × 40 × 35 cm and Extra Large 48 × 45 × 38 cm, all in the Dimensions & fit panel above in centimetres and inches. The cave in our photos is the Extra Large, and the adult cat in them fills its floor curled up. These figures have not yet been independently verified and the usable interior is not yet measured, so we do not promise a fit for any particular cat."
     },
     {
       "id": "use",
@@ -396,7 +360,7 @@
     "debug": true
   },
   "missing": [
-    "Independent check of the quotation's external size chart (the order sheet confirms our sample is the 48 × 45 × 38 cm Extra Large). Inside width, opening-to-front depth and base wall are now measured on the sample; still to measure: straight opening height, inside back-to-front floor length, and product weight. Which size each edition is sold in.",
+    "Independent check of the quotation's size chart (the order sheet confirms our sample is the 48 × 45 × 38 cm Extra Large; the December text with 33, 36 and 40 cm cubes and small openings does not describe this product). Usable interior, opening and product weight from the sample. Which size each edition is sold in.",
     "Care instructions for the shell (cushion: removable, machine or hand wash, per supplier). Confirmation that the ears, horns, spikes and pom-pom are included, since the specification says no decorations.",
     "Material safety documentation",
     "Selling price and any compare-at price",
@@ -483,10 +447,10 @@
       ]
     }
   ],
-  "sizesNote": "External size (length × width × height) in the three sizes on the supplier's quotation and order sheet. Our photographed sample is the Extra Large. The outer dimensions are supplier-stated; the inside width, opening-to-front depth and base wall are measured on our Extra Large sample, with the tape photos in the gallery. Which sizes each colour is sold in is confirmed with the product catalog; none is confirmed yet.",
+  "sizesNote": "External size (length × width × height) in the three sizes on the supplier's quotation and order sheet. Our photographed sample is the Extra Large. Dimensions are supplier-stated and have not yet been independently verified; we measure the sample before ordering opens. Which sizes each colour is sold in is confirmed with the product catalog; none is confirmed yet.",
   "fitTip": {
     "title": "Finding the right fit",
-    "text": "Measure your cat curled up and compare it with the measured inside width of about 33 cm (13 in) on the Extra Large. The size table shows the outer shell, which includes padded walls, so allow for that when comparing stretched-out length."
+    "text": "Measure your cat's preferred resting position, curled up and stretched out, and compare it with the external sizes above. Allow some room inside, since these are outer dimensions with padded walls; usable interior measurements follow once we have measured our sample."
   },
   "shopify": {
     "domain": "0b1qjx-f5.myshopify.com",
@@ -541,22 +505,5 @@
     "launchSizeReason": "Owner, 14 Dec 2026 (evening): launch with the Extra Large, the photographed and cat-tested sample, after the order sheet showed it is the XL. The earlier Large lock rested on one size covering small and medium cats; the XL covers the same range. Not a fit claim on the site until the interior is measured.",
     "sampleSize": "xl",
     "launchSizeReview": "Resolved 14 Dec 2026: the order sheet shows both samples are 48 × 45 × 38 cm, the quotation's Extra Large. The owner chose the XL as the launch size; Medium and Large are held."
-  },
-  "measured": {
-    "source": "Measured with a tape on our own Cow Print Extra Large sample on 22 Dec 2026. Readings are to the nearest half centimetre; see the three tape photos in the gallery.",
-    "rows": [
-      [
-        "Inside width",
-        "about 33 cm · 13 in, across the cushion at the opening"
-      ],
-      [
-        "Opening to front",
-        "about 33 cm · 13 in, from the top of the opening down to the cushion and out to the front edge"
-      ],
-      [
-        "Base wall",
-        "about 8.5 cm · 3.3 in, outer height under the opening"
-      ]
-    ]
   }
 }

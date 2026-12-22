@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ur Pick · Measurement overlay</title>
+<style>
+  :root { --cream:#FFF8F1; --sand:#FBE6D2; --ink:#2B1A1E; --plum:#452B2F; --peach:#FEC89A; --taupe:#7E6A6E; --clay:#C97A3E; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.5 Inter, system-ui, sans-serif; color: var(--ink); background: var(--cream); }
+  header { padding: 14px 20px; background: var(--plum); color: var(--peach); display: flex; align-items: center; gap: 14px; }
+  header b { font-size: 18px; letter-spacing: .02em; }
+  header span { color: #e9d3c0; font-size: 13px; }
+  main { display: grid; grid-template-columns: 1fr 340px; gap: 18px; padding: 18px 20px; align-items: start; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+  .stage { position: relative; background: var(--sand); border-radius: 14px; overflow: hidden; aspect-ratio: 1; display: grid; place-items: center; }
+  .stage canvas { max-width: 100%; max-height: 100%; display: block; cursor: crosshair; touch-action: none; }
+  .stage .hint[hidden] { display: none; } .stage .hint { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; color: var(--taupe); padding: 30px; pointer-events: none; }
+  aside { background: #fff; border-radius: 14px; padding: 16px; box-shadow: 0 2px 10px rgba(43,26,30,.08); display: grid; gap: 12px; }
+  h2 { font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--taupe); margin: 8px 0 0; }
+  label { display: grid; gap: 4px; font-size: 13px; color: var(--taupe); }
+  input[type=text], input[type=number], select { font: inherit; padding: 8px 10px; border: 1px solid #e3d5cb; border-radius: 8px; width: 100%; color: var(--ink); }
+  button { font: inherit; padding: 9px 12px; border-radius: 999px; border: 1px solid var(--plum); background: var(--plum); color: #fff; cursor: pointer; }
+  button.ghost { background: transparent; color: var(--plum); }
+  button:disabled { opacity: .45; cursor: default; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; }
+  .dims { display: grid; gap: 8px; }
+  .dim { border: 1px solid #efe3d8; border-radius: 10px; padding: 8px 10px; display: grid; gap: 6px; }
+  .dim.on { border-color: var(--clay); background: #fff6ee; }
+  .dim .t { display: flex; justify-content: space-between; align-items: center; font-size: 13px; }
+  .dim .t button { padding: 3px 9px; font-size: 12px; }
+  .fine { font-size: 12px; color: var(--taupe); }
+  .warn { font-size: 12px; color: var(--clay); background: #fff3e8; border-radius: 8px; padding: 8px 10px; }
+  .mode { font-size: 13px; color: var(--clay); min-height: 1.4em; }
+</style>
+</head>
+<body>
+<header><b>Ur Pick · Measurement overlay</b><span>Draws dimension labels on a photo of the product you measured. Numbers are typed by you; nothing is guessed.</span></header>
+<main>
+  <div class="stage" id="stage">
+    <canvas id="c" width="1000" height="1000"></canvas>
+    <div class="hint" id="hint">Choose a photo of the real product, then click two points for each measurement.</div>
+  </div>
+  <aside>
+    <div class="row">
+      <input type="file" id="file" accept="image/*" style="display:none">
+      <button type="button" id="pick">Choose photo</button>
+    </div>
+    <div class="warn">Only type a figure you measured with a tape on this exact unit. Say what was measured, e.g. "Inside width: 31 cm (12.2 in)".</div>
+    <h2>Add a measurement</h2>
+    <label>Label<input type="text" id="label" placeholder="Inside width: __ cm (__ in)"></label>
+    <div class="row"><button type="button" id="add">Click two points</button><button type="button" class="ghost" id="cancel" hidden>Cancel</button></div>
+    <div class="mode" id="mode"></div>
+    <h2>Measurements</h2>
+    <div class="dims" id="dims"><div class="fine">None yet.</div></div>
+    <h2>Footer note</h2>
+    <label>Shown bottom-left (optional)<input type="text" id="note" placeholder="Measured on our Cow Print sample, 23 Dec 2026"></label>
+    <h2>Export</h2>
+    <label>Size<select id="size"><option value="1000">1000 px (gallery)</option><option value="2000">2000 px (print / zoom)</option></select></label>
+    <div class="row"><button type="button" id="export" disabled>Download PNG</button><button type="button" class="ghost" id="clear">Clear all</button></div>
+    <p class="fine">Tip: drag any endpoint to adjust it. Lines snap to horizontal or vertical when nearly so; hold Shift to keep a free angle. The 1000 px square export matches the other gallery photos; the site build makes its own 320 px thumbnail from it.</p>
+  </aside>
+</main>
+<script>
+(function () {
+  var C = document.getElementById("c"), ctx = C.getContext("2d"), img = null, square = true;
+  var dims = [], active = -1, pending = null, drag = null;   // dims: {label, a:[x,y], b:[x,y]} in canvas units (0..1000)
+  var $ = function (id) { return document.getElementById(id); };
+  var FONT = "600 26px Inter, system-ui, sans-serif";
+
+  function layout() {
+    // Image placement on the 1000-unit canvas: square = pad to 1:1 on cream; else letterbox to the longer side
+    if (!img) return null;
+    var s = Math.min(1000 / img.naturalWidth, 1000 / img.naturalHeight), w = img.naturalWidth * s, h = img.naturalHeight * s;
+    return { x: (1000 - w) / 2, y: (1000 - h) / 2, w: w, h: h };
+  }
+  function draw() {
+    ctx.clearRect(0, 0, 1000, 1000); ctx.fillStyle = "#FFF8F1"; ctx.fillRect(0, 0, 1000, 1000);
+    var L = layout(); if (L) ctx.drawImage(img, L.x, L.y, L.w, L.h);
+    dims.forEach(function (d, i) { drawDim(d, i === active); });
+    if (pending && pending.a) { dot(pending.a, "#C97A3E"); }
+    var note = $("note").value.trim(); if (note) pill(note, 24, 1000 - 24, "left", "bottom", 20);
+    $("hint").hidden = !!img; $("export").disabled = !img;
+  }
+  function dot(p, col) { ctx.beginPath(); ctx.arc(p[0], p[1], 7, 0, Math.PI * 2); ctx.fillStyle = col; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = "#fff"; ctx.stroke(); }
+  function arrow(a, b) {
+    var ang = Math.atan2(b[1] - a[1], b[0] - a[0]), L = 18, W = 9;
+    ctx.beginPath(); ctx.moveTo(b[0], b[1]);
+    ctx.lineTo(b[0] - L * Math.cos(ang) + W * Math.sin(ang), b[1] - L * Math.sin(ang) - W * Math.cos(ang));
+    ctx.lineTo(b[0] - L * Math.cos(ang) - W * Math.sin(ang), b[1] - L * Math.sin(ang) + W * Math.cos(ang));
+    ctx.closePath(); ctx.fill();
+  }
+  function pill(text, x, y, ax, ay, fs) {
+    ctx.font = "600 " + fs + "px Inter, system-ui, sans-serif"; var w = ctx.measureText(text).width + 32, h = fs + 22, r = h / 2;
+    var px = ax === "center" ? x - w / 2 : ax === "right" ? x - w : x, py = ay === "center" ? y - h / 2 : ay === "bottom" ? y - h : y;
+    ctx.beginPath(); ctx.moveTo(px + r, py); ctx.arcTo(px + w, py, px + w, py + h, r); ctx.arcTo(px + w, py + h, px, py + h, r); ctx.arcTo(px, py + h, px, py, r); ctx.arcTo(px, py, px + w, py, r); ctx.closePath();
+    ctx.fillStyle = "rgba(255,255,255,.94)"; ctx.fill(); ctx.lineWidth = 1.5; ctx.strokeStyle = "rgba(43,26,30,.18)"; ctx.stroke();
+    ctx.fillStyle = "#2B1A1E"; ctx.textBaseline = "middle"; ctx.textAlign = "center"; ctx.fillText(text, px + w / 2, py + h / 2 + 1);
+    return { x: px, y: py, w: w, h: h };
+  }
+  function drawDim(d, on) {
+    var a = d.a, b = d.b;
+    ctx.lineCap = "round"; ctx.lineWidth = 9; ctx.strokeStyle = "rgba(255,255,255,.9)"; ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.stroke();
+    ctx.lineWidth = 4; ctx.strokeStyle = on ? "#C97A3E" : "#2B1A1E"; ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.stroke();
+    ctx.fillStyle = on ? "#C97A3E" : "#2B1A1E"; arrow(a, b); arrow(b, a);
+    // end ticks
+    var ang = Math.atan2(b[1] - a[1], b[0] - a[0]) + Math.PI / 2, t = 14;
+    [a, b].forEach(function (p) { ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(p[0] - t * Math.cos(ang), p[1] - t * Math.sin(ang)); ctx.lineTo(p[0] + t * Math.cos(ang), p[1] + t * Math.sin(ang)); ctx.stroke(); });
+    var mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2, vertical = Math.abs(b[0] - a[0]) < Math.abs(b[1] - a[1]);
+    var lab = d.label || "(no label)";
+    if (vertical) { ctx.font = FONT; var lw = ctx.measureText(lab).width + 32; pill(lab, mx + 22 + lw > 990 ? mx - 22 : mx + 22, my, mx + 22 + lw > 990 ? "right" : "left", "center", 26); }
+    else { ctx.font = FONT; var hw = ctx.measureText(lab).width / 2 + 16; pill(lab, Math.max(hw + 10, Math.min(1000 - hw - 10, mx)), my, "center", "center", 26); }
+    if (on) { dot(a, "#C97A3E"); dot(b, "#C97A3E"); }
+  }
+
+  function pos(e) { var r = C.getBoundingClientRect(), t = e.touches ? e.touches[0] : e; return [(t.clientX - r.left) * 1000 / r.width, (t.clientY - r.top) * 1000 / r.height]; }
+  function snap(a, p, shift) { if (shift) return p; var dx = Math.abs(p[0] - a[0]), dy = Math.abs(p[1] - a[1]); if (dx > dy * 4) return [p[0], a[1]]; if (dy > dx * 4) return [a[0], p[1]]; return p; }
+  function near(p) { for (var i = 0; i < dims.length; i++) { var d = dims[i]; if (Math.hypot(d.a[0] - p[0], d.a[1] - p[1]) < 18) return { i: i, k: "a" }; if (Math.hypot(d.b[0] - p[0], d.b[1] - p[1]) < 18) return { i: i, k: "b" }; } return null; }
+
+  C.addEventListener("pointerdown", function (e) {
+    if (!img) return; var p = pos(e);
+    if (pending) {
+      if (!pending.a) { pending.a = p; $("mode").textContent = "Now click the second point."; draw(); return; }
+      dims.push({ label: pending.label, a: pending.a, b: snap(pending.a, p, e.shiftKey) }); active = dims.length - 1; pending = null; endAdd(); list(); draw(); return;
+    }
+    var h = near(p); if (h) { active = h.i; drag = h; C.setPointerCapture(e.pointerId); list(); draw(); }
+  });
+  C.addEventListener("pointermove", function (e) { if (!drag) return; var d = dims[drag.i], p = pos(e); d[drag.k] = snap(drag.k === "a" ? d.b : d.a, p, e.shiftKey); draw(); });
+  C.addEventListener("pointerup", function () { drag = null; });
+
+  function endAdd() { $("add").disabled = false; $("cancel").hidden = true; $("mode").textContent = ""; C.style.cursor = "crosshair"; }
+  $("add").addEventListener("click", function () {
+    if (!img) { alert("Choose a photo first."); return; }
+    var lab = $("label").value.trim(); if (!lab) { alert("Type the label first, including the figure you measured."); $("label").focus(); return; }
+    pending = { label: lab, a: null }; $("add").disabled = true; $("cancel").hidden = false; $("mode").textContent = "Click the first point on the photo."; C.style.cursor = "crosshair";
+  });
+  $("cancel").addEventListener("click", function () { pending = null; endAdd(); draw(); });
+  $("clear").addEventListener("click", function () { if (dims.length && !confirm("Remove all measurements?")) return; dims = []; active = -1; pending = null; endAdd(); list(); draw(); });
+  $("note").addEventListener("input", draw);
+
+  function list() {
+    var box = $("dims"); box.innerHTML = "";
+    if (!dims.length) { box.innerHTML = '<div class="fine">None yet.</div>'; return; }
+    dims.forEach(function (d, i) {
+      var el = document.createElement("div"); el.className = "dim" + (i === active ? " on" : "");
+      el.innerHTML = '<div class="t"><span>' + (i + 1) + '</span><button type="button" class="ghost" data-del="' + i + '">Remove</button></div><input type="text" value="" data-i="' + i + '">';
+      el.querySelector("input").value = d.label;
+      el.querySelector("input").addEventListener("input", function (e) { d.label = e.target.value; draw(); });
+      el.querySelector("input").addEventListener("focus", function () { active = i; list(); draw(); });
+      el.querySelector("[data-del]").addEventListener("click", function () { dims.splice(i, 1); active = -1; list(); draw(); });
+      box.appendChild(el);
+    });
+  }
+
+  $("pick").addEventListener("click", function () { $("file").click(); });
+  $("file").addEventListener("change", function (e) { var f = e.target.files[0]; if (!f) return; loadImage(URL.createObjectURL(f)); });
+  function loadImage(url) { var im = new Image(); im.onload = function () { img = im; dims = []; active = -1; list(); draw(); }; im.src = url; }
+
+  $("export").addEventListener("click", function () {
+    var S = +$("size").value, out = document.createElement("canvas"); out.width = S; out.height = S;
+    var octx = out.getContext("2d"); octx.scale(S / 1000, S / 1000);
+    var keep = ctx; ctx = octx; var a = active; active = -1; draw(); active = a; ctx = keep; draw();
+    var link = document.createElement("a"); link.download = "cat-cave-measured-" + S + ".png"; link.href = out.toDataURL("image/png"); link.click();
+  });
+  // for scripted checks
+  window.__overlay = { load: loadImage, add: function (label, a, b) { dims.push({ label: label, a: a, b: b }); list(); draw(); }, png: function () { return C.toDataURL("image/png"); }, note: function (t) { $("note").value = t; draw(); } };
+  draw();
+})();
+</script>
+</body>
+</html>
