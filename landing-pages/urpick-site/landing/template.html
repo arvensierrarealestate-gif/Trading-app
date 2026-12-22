@@ -161,6 +161,9 @@
         <div class="more-info">
           <details id="dimsDetails"><summary>Dimensions &amp; fit</summary>
             <table class="specs"><caption class="sr-only">Dimensions</caption><tbody id="dimsBody"></tbody></table>
+            <p class="lbl" style="margin-top:.25rem" id="measLbl" hidden>Measured on our sample</p>
+            <table class="specs" id="measTable" aria-labelledby="measLbl" hidden><caption class="sr-only">Measured on our sample</caption><tbody></tbody></table>
+            <p class="fine2" id="measNote" hidden></p>
             <p class="lbl" style="margin-top:.25rem" id="sizeLbl">Size guide · reference</p>
             <table class="specs sizes" id="sizeTable" aria-labelledby="sizeLbl"><thead><tr><th scope="col">Size</th><th scope="col">cm</th><th scope="col">in</th></tr></thead><tbody></tbody></table>
             <p class="fine2" id="sizesNote"></p>
@@ -413,10 +416,11 @@ var BASE = "{{BASE}}";
     Array.prototype.forEach.call($("sizeTable").querySelectorAll(".pick"), function (b) { b.addEventListener("click", function () { var id = b.closest("tr").getAttribute("data-id"); sizeSel = SZ.filter(function (z) { return z.id === id; })[0]; renderDims(); track("size_guide_select", { size: id }); }); });
   }
   renderDims();
+  if (CONFIG.measured && CONFIG.measured.rows && CONFIG.measured.rows.length) { $("measLbl").hidden = false; $("measTable").hidden = false; $("measNote").hidden = false; $("measTable").querySelector("tbody").innerHTML = CONFIG.measured.rows.map(function (r) { return "<tr><th scope=\"row\">" + esc(r[0]) + "</th><td>" + esc(r[1]) + "</td></tr>"; }).join(""); $("measNote").textContent = CONFIG.measured.source || ""; }
   $("sizesNote").textContent = CONFIG.sizesNote || ""; if (CONFIG.fitTip) $("fitTip").innerHTML = "<b>" + esc(CONFIG.fitTip.title) + "</b>" + esc(CONFIG.fitTip.text);
   $("careBody").innerHTML = [["Materials", S.materials], ["Construction", S.construction], ["Care", S.care], ["Safety", S.safety]].map(function (r) { return "<tr><th scope=\"row\">" + esc(r[0]) + "</th><td>" + (r[1] ? esc(r[1]) : tbc) + "</td></tr>"; }).join("");
   $("dimsDetails").addEventListener("toggle", function () { if ($("dimsDetails").open) track("size_guide_open", {}); });
-  // Which size? A scripted comparison of the cat's measured length with the supplier's EXTERNAL sizes. It never claims a fit: interior measurements are pending and the sizes are not independently verified.
+  // Which size? A scripted comparison of the cat's measured length with the supplier's EXTERNAL sizes. It never claims a fit; the measured inside figures live in CONFIG.measured.
   $("sizeHelpForm").addEventListener("submit", function (e) {
     e.preventDefault();
     var raw = parseFloat($("catLen").value), unit = $("catUnit").value, out = $("sizeHelpOut");
@@ -425,7 +429,7 @@ var BASE = "{{BASE}}";
     var rows = SZ.map(function (z) { var ok = z.cm[0] >= cm; return '<li><span class="' + (ok ? "ok" : "no") + '">' + esc(z.name) + '</span> \u2014 ' + z.cm[0] + ' cm / ' + z["in"][0] + ' in long outside, ' + (ok ? 'at least as long as your cat' : 'shorter than your cat stretched out') + '</li>'; });
     var fits = SZ.filter(function (z) { return z.cm[0] >= cm; }).map(function (z) { return z.name; });
     var lead = fits.length ? 'Sizes at least as long on the outside as your cat (' + (Math.round(cm * 10) / 10) + ' cm / ' + (Math.round(inch * 10) / 10) + ' in): <b>' + esc(fits.join(", ")) + '</b>.' : 'None of the listed sizes is as long on the outside as your cat stretched out (' + (Math.round(cm * 10) / 10) + ' cm). Many cats curl up in a cave, so a size may still work, but we can\u2019t confirm that yet.';
-    out.hidden = false; out.innerHTML = lead + '<ul>' + rows.join("") + '</ul><p class="fine2">Reference only. These are the supplier\u2019s external dimensions, not yet independently verified; the usable interior is smaller and its measurements are pending. Which sizes each colour is sold in is still to be confirmed.</p>';
+    out.hidden = false; out.innerHTML = lead + '<ul>' + rows.join("") + '</ul><p class="fine2">Reference only. These are the supplier\u2019s external dimensions. The usable inside is smaller: about 33 cm across on our Extra Large sample, measured above. Which sizes each colour is sold in is still to be confirmed.</p>';
     track("size_helper_compare", { length_cm: Math.round(cm), matches: fits.length });
   });
   $("careDetails").addEventListener("toggle", function () { if ($("careDetails").open) track("product_detail_interaction", { detail: "care" }); });
