@@ -73,7 +73,7 @@ head = f"""<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{title}</title>
-<meta name="description" content="UrPick — everyday essentials for pets and the people who love them. Coming soon.">
+<meta name="description" content="Ur Pick — everyday essentials for pets and the people who love them. Coming soon.">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="Everyday essentials for pets and the people who love them.">
 <meta property="og:image" content="{SITE_URL}/assets/photos/hero-household.jpg">
