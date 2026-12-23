@@ -1,6 +1,6 @@
 # Calm Collar ad: clone of Gentle Paws "comment-reply explainer" (spy ad 6)
 
-Date: 23 Dec 2026. Status: v1 animatic with voice-over (Arcads text-to-speech, voice "Judy", calm American, 16 credits), nothing published. Cuts retimed to the spoken phrases; runtime 45.5 s.
+Date: 23 Dec 2026. Status: v1 approved 23 Dec 2026 (voice-over by Arcads text-to-speech, voice "Judy", calm American, 16 credits). File: docs/ads/calm-collar-ad6-clone-v1.mp4. Not published; held until the waitlist page and supplier confirmation are in place. Cuts retimed to the spoken phrases; runtime 45.5 s.
 
 Reference: Gentle Paws Meta/TikTok ad, 61 s, one presenter on a sofa with a white cat, comment-reply overlays, B-roll of cats, diffuser and a fitting. Cloned for beat order and shot types only. No footage, wording, actor or music from the reference is reused.
 
