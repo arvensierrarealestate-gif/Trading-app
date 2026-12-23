@@ -1,0 +1,402 @@
+{
+  "slug": "calm-collar",
+  "route": "/products/calm-collar",
+  "brand": "Ur Pick",
+  "name": "Calm Collar for Cats",
+  "shortName": "Calm Collar",
+  "displayName": "Ur Pick Calm Collar",
+  "productId": "urpick-calm-collar",
+  "category": "cats",
+  "need": "comfort-play",
+  "path": "rest",
+  "status": "preview",
+  "statusNote": "Preview build. Ordering opens once a supplier confirms the active ingredient in writing, price and stock are set, and we have checked a sample.",
+  "currency": "USD",
+  "price": null,
+  "compareAt": null,
+  "stock": null,
+  "variants": [
+    {
+      "id": "purple",
+      "name": "Purple",
+      "hex": "#6B3FA0",
+      "status": "hero",
+      "available": false,
+      "variantId": null,
+      "note": "Listing colour",
+      "edition": "Purple Edition",
+      "detail": "Smooth deep-purple silicone band with a dark-grey slide buckle",
+      "image": "/assets/photos/calm-collar-collar.jpg",
+      "thumb": "/assets/photos/calm-collar-collar-thumb.jpg",
+      "size": null
+    }
+  ],
+  "highlights": [
+    "Smooth silicone band, trimmed to fit after fastening",
+    "Dark-grey slide buckle, not a breakaway clasp; supervised wear advised",
+    "Three collars to a round tin, per the supplier's listing"
+  ],
+  "highlightsNote": "From the supplier's listing. The active ingredient, wear time and neck range are unverified until a supplier confirms them in writing; nothing here claims them.",
+  "specsTitle": "Size & fit",
+  "careTitle": "Materials & safety",
+  "specRows": [
+    [
+      "Fit",
+      "fit"
+    ],
+    [
+      "Closure",
+      "closure"
+    ],
+    [
+      "What it is",
+      "pheromone"
+    ],
+    [
+      "How long one lasts",
+      "duration"
+    ],
+    [
+      "Pack",
+      "pack"
+    ]
+  ],
+  "careRows": [
+    [
+      "Materials",
+      "materials"
+    ],
+    [
+      "Care",
+      "care"
+    ],
+    [
+      "Safety",
+      "safety"
+    ]
+  ],
+  "specs": {
+    "fit": "One size. The band is about 48 cm (19 in) long before trimming, per the supplier's listing. Fasten the buckle, leave room for two fingers between the band and the neck, then cut the excess beyond the buckle with scissors. The listing also quotes a 25-inch maximum neck, which does not match the band length, so the neck range is confirmed with the supplier before ordering opens.",
+    "closure": "A dark-grey plastic slide buckle. It is not a breakaway clasp: it does not open on its own if the collar catches on something. We advise supervised wear and removing the collar before your cat goes outdoors unsupervised. Whether a breakaway version exists is a question for the supplier, not yet asked.",
+    "pheromone": "Sold as a drug-free, pheromone-based calming collar. No supplier has yet confirmed the active ingredient in writing, and we do not list the collar for sale until one does. We make no claim about what it contains or what it does until then.",
+    "duration": "To be confirmed. The supplier's tin label gives a figure we have not verified, so no wear time appears anywhere on this site until a supplier confirms it in writing.",
+    "pack": "Three collars to a round metal tin, per the supplier's listing. How a two-pack is packed is confirmed before ordering opens.",
+    "materials": "Smooth matte silicone band and a plastic buckle, per the supplier's listing; confirmed on a sample. We are also confirming in writing that the band contains no lavender, chamomile, tea tree or other essential oils, since several generic collars use those instead of a pheromone.",
+    "care": "Keep the tin sealed until use. Some generic collars have a rubbery smell when the tin is first opened; we check ours on a sample. Care for the band is confirmed from the packaging before ordering opens.",
+    "safety": "Not a medicine and not a substitute for veterinary care. A sudden change in behaviour, toileting or appetite is a reason to see a vet first. Remove the collar if the skin under it looks irritated or the fur thins. The buckle is not breakaway, so supervise wear. Minimum age and any other restrictions come from the supplier's documentation, which is pending."
+  },
+  "sizes": [],
+  "sizesNote": "",
+  "shipping": {
+    "summary": "Shipping options, costs, and delivery estimates will be confirmed before ordering opens."
+  },
+  "returns": {
+    "summary": "Proposed 30-day returns for unused items in their original condition. Full terms will be available before ordering opens."
+  },
+  "support": {
+    "email": "yourpick2025@gmail.com",
+    "tiktok": "https://www.tiktok.com/@yourpick2025",
+    "facebook": "https://www.facebook.com/profile.php?id=61585565952893"
+  },
+  "media": {
+    "hero": {
+      "src": null,
+      "alt": "The purple Calm Collar for cats",
+      "label": "Product photo"
+    },
+    "sourceNote": "These are concept renders built on the supplier's photos, not photographs of the product. Real sample photos replace them before ordering opens.",
+    "gallery": [
+      {
+        "label": "The collar",
+        "alt": "A purple trim-to-fit cat collar with a grey slide buckle, on a white background",
+        "src": {
+          "purple": "/assets/photos/calm-collar-collar.jpg"
+        },
+        "thumb": {
+          "purple": "/assets/photos/calm-collar-collar-thumb.jpg"
+        }
+      },
+      {
+        "label": "On the cat",
+        "alt": "A tabby cat wearing the purple collar, sitting on a cushion beside the sealed tin",
+        "src": {
+          "purple": "/assets/photos/calm-collar-wearing.jpg"
+        },
+        "thumb": {
+          "purple": "/assets/photos/calm-collar-wearing-thumb.jpg"
+        }
+      },
+      {
+        "label": "Fitting it",
+        "alt": "Hands fastening the purple collar around a tabby cat's neck",
+        "src": {
+          "purple": "/assets/photos/calm-collar-fitting.jpg"
+        },
+        "thumb": {
+          "purple": "/assets/photos/calm-collar-fitting-thumb.jpg"
+        }
+      },
+      {
+        "label": "Two-finger check",
+        "alt": "Two fingers slipped between the fastened collar and the cat's neck to check the fit",
+        "src": {
+          "purple": "/assets/photos/calm-collar-fitcheck.jpg"
+        },
+        "thumb": {
+          "purple": "/assets/photos/calm-collar-fitcheck-thumb.jpg"
+        }
+      },
+      {
+        "label": "Trim to fit",
+        "alt": "Hands cutting the excess band beyond the buckle with scissors",
+        "src": {
+          "purple": "/assets/photos/calm-collar-trim.jpg"
+        },
+        "thumb": {
+          "purple": "/assets/photos/calm-collar-trim-thumb.jpg"
+        }
+      },
+      {
+        "label": "What's in the tin",
+        "alt": "Three purple collars laid flat beside the open white tin and its purple lid",
+        "src": {
+          "purple": "/assets/photos/calm-collar-pack.jpg"
+        },
+        "thumb": {
+          "purple": "/assets/photos/calm-collar-pack-thumb.jpg"
+        }
+      },
+      {
+        "label": "The tin",
+        "alt": "The sealed tin with its purple lid beside three collars",
+        "src": {
+          "purple": "/assets/photos/calm-collar-tin.jpg"
+        },
+        "thumb": {
+          "purple": "/assets/photos/calm-collar-tin-thumb.jpg"
+        }
+      },
+      {
+        "label": "By the window",
+        "alt": "A tabby cat wearing the purple collar sitting on a windowsill looking at the garden",
+        "src": {
+          "purple": "/assets/photos/calm-collar-window.jpg"
+        },
+        "thumb": {
+          "purple": "/assets/photos/calm-collar-window-thumb.jpg"
+        }
+      },
+      {
+        "label": "At rest",
+        "alt": "A grey and white cat wearing the purple collar asleep on an armchair",
+        "src": {
+          "purple": "/assets/photos/calm-collar-rest.jpg"
+        },
+        "thumb": {
+          "purple": "/assets/photos/calm-collar-rest-thumb.jpg"
+        }
+      }
+    ]
+  },
+  "angles": {
+    "problem": {
+      "format": "M01 Demonstration / problem-first",
+      "eyebrow": "For the cat who hides, hisses or sprays",
+      "headline": "A Calmer Signal Your Cat Carries With Them.",
+      "sub": "A drug-free, pheromone-based collar your cat wears, so whatever it carries goes where the cat goes rather than staying near a plug-in. Every cat responds differently, and the active ingredient is confirmed with the supplier before we sell it.",
+      "video": null,
+      "variant": "purple"
+    },
+    "education": {
+      "format": "M03 Explainer",
+      "eyebrow": "How pheromone collars are designed to work",
+      "headline": "Cats Mark Safe Places With Their Cheeks. This Borrows the Idea.",
+      "sub": "When a cat rubs its face on a chair leg it leaves a pheromone that says this spot is fine. Pheromone products borrow that idea. One placebo-controlled study of 624 cats over 28 days on a branded collar, funded by its maker, reported better owner-reported improvement than a plain collar; that is not this product, and responses vary. We describe the design, not a result.",
+      "video": null,
+      "variant": "purple"
+    },
+    "multicat": {
+      "format": "M05 Situation / multi-cat",
+      "eyebrow": "For homes with more than one cat",
+      "headline": "One Signal Per Cat, Wherever Each of Them Goes.",
+      "sub": "A diffuser covers one room. A collar goes with each cat to the places they actually argue over. Designed for use alongside, not instead of, slow introductions and separate resources.",
+      "video": null,
+      "variant": "purple"
+    },
+    "product": {
+      "format": "M04 Product-led",
+      "eyebrow": "The Calm Collar, in detail",
+      "headline": "A Soft Silicone Band, a Slide Buckle, Trimmed to Fit.",
+      "sub": "Smooth deep-purple silicone band, dark-grey slide buckle, trimmed with scissors after fastening. Three to a tin, per the supplier's listing.",
+      "video": null,
+      "variant": "purple"
+    }
+  },
+  "defaultAngle": "problem",
+  "ctaTests": {
+    "a": "Shop the Calm Collar",
+    "b": "See the Calm Collar",
+    "c": "Choose the Calm Collar"
+  },
+  "defaultCta": "a",
+  "benefits": [
+    {
+      "title": "Goes where the cat goes",
+      "text": "Worn on the cat rather than plugged into a wall, so it is there under the bed, on the windowsill and in the other cat's favourite chair."
+    },
+    {
+      "title": "Fitted in a minute",
+      "text": "Fasten the slide buckle, leave two fingers of room, trim the excess. Check the fit every few days; a slide buckle can loosen, which is the commonest complaint about collars like this."
+    },
+    {
+      "title": "Honest about what it is",
+      "text": "Drug-free and pheromone-based is all we say until a supplier confirms the active ingredient in writing. Some cats show a change, some show none, and a sudden change in behaviour is a reason to see a vet first."
+    }
+  ],
+  "faq": [
+    {
+      "id": "work",
+      "q": "Does it work?",
+      "a": "Pheromone products are designed to mimic the facial pheromone cats leave when they rub on things. The evidence is modest: one placebo-controlled study of 624 cats over 28 days on a branded pheromone collar, funded by its maker, reported better owner-reported improvement in problem urination, scratching and conflict than a plain collar. That product is not this one, responses vary a great deal between cats, and some show no change at all. We do not promise any change in behaviour. If a behaviour is new or sudden, especially peeing outside the box, a vet visit comes first, because that can be medical."
+    },
+    {
+      "id": "intro",
+      "q": "How do I fit it?",
+      "a": "Fasten the slide buckle so you can slip two fingers between the band and the neck, then cut the excess beyond the buckle with scissors. Check the fit again after a day, then every few days, and whenever your cat's weight changes."
+    },
+    {
+      "id": "off",
+      "q": "Will it come off or loosen?",
+      "a": "A slide buckle can loosen with wear; the fastener loosening or the collar coming off is the most common complaint about collars of this kind. Check it every few days and re-seat the buckle. It is not a breakaway clasp, so supervise wear and remove it before unsupervised time outdoors.",
+      "specKey": "closure"
+    },
+    {
+      "id": "use",
+      "q": "What if my cat doesn’t respond?",
+      "a": "Many cats do not, and that is not a fault in your cat. Give it the full period on one collar once the supplier has confirmed it, keep the usual things in place such as separate litter boxes and resting spots, and if nothing changes, the returns policy applies as published."
+    },
+    {
+      "id": "safety",
+      "q": "Is it safe?",
+      "a": "Remove the collar if the skin under it looks irritated or the fur thins, which some owners of generic collars report. The buckle is not breakaway, so supervise wear. Minimum age and any other restrictions come from the supplier's documentation, which is pending. It is not a medicine and does not replace veterinary care.",
+      "specKey": "safety"
+    },
+    {
+      "id": "duration",
+      "q": "How long does one collar last?",
+      "a": "To be confirmed. The supplier's tin label gives a figure we have not verified, so we publish nothing until a supplier confirms it in writing.",
+      "specKey": "duration"
+    },
+    {
+      "id": "oils",
+      "q": "What is in it? Any essential oils?",
+      "a": "We are confirming the active ingredient in writing, and that the band contains no lavender, chamomile, tea tree or other essential oils. The collar is not listed for sale until both are confirmed.",
+      "specKey": "materials"
+    },
+    {
+      "id": "smell",
+      "q": "Does it smell?",
+      "a": "Some generic collars have a rubbery smell when the tin is first opened. We check ours on a sample and will say here what we found.",
+      "specKey": "care"
+    },
+    {
+      "id": "pack",
+      "q": "How many collars do I get?",
+      "a": "Three collars to a tin, per the supplier's listing. The pack options and how a two-pack is packed are confirmed before ordering opens.",
+      "specKey": "pack"
+    },
+    {
+      "id": "shipping",
+      "q": "How long does shipping take?",
+      "a": "Shipping options, costs, and delivery estimates will be confirmed before ordering opens.",
+      "link": "/#shipping-returns"
+    },
+    {
+      "id": "return",
+      "q": "What is the return policy?",
+      "a": "Proposed 30-day returns for unused items in their original condition. Full terms will be available before ordering opens.",
+      "link": "/#shipping-returns"
+    }
+  ],
+  "pdp": {
+    "whoFor": "Adult cats who tolerate wearing a collar and can be supervised in it, since the buckle is not breakaway. Homes with more than one cat, cats that hide or spray, and cats facing a change such as a move or a new arrival. Not for kittens below the supplier's minimum age, which is pending.",
+    "included": "Three collars in a round metal tin, per the supplier's listing. Pack options of two, three or six collars and how a two-pack is packed are confirmed before ordering opens."
+  },
+  "analytics": {
+    "metaPixelId": "1613678656642540",
+    "tiktokPixelId": "",
+    "consentRequired": false,
+    "debug": true
+  },
+  "missing": [
+    "A supplier's written confirmation of the active ingredient (gating item; RFQ drafted 16 Dec, not sent).",
+    "Wear time per collar and maximum neck size, both unverified (tin label figures conflict with the band length).",
+    "Whether a breakaway version exists.",
+    "A sample to measure the band, test the buckle, check for smell and photograph; the nine renders are replaced then.",
+    "Regulatory position (US) from counsel before any efficacy copy.",
+    "Selling price display: the 2 / 3 / 6 pack ladder is decided but not shown until ordering opens.",
+    "Shopify publication (draft exists, handle calm-collar-for-cats) and inventory.",
+    "Final shipping options, costs and delivery estimates; final returns terms (30-day period is proposed).",
+    "Authentic customer reviews and photos, with permission."
+  ],
+  "edition": "Purple Edition",
+  "upsell": {
+    "heading": "Keep the Next One Ready.",
+    "copy": "Each collar lasts a set time, which the supplier confirms. A second tin means the next one is there when the first runs out, or covers a second cat.",
+    "options": [
+      {
+        "id": "one",
+        "title": "One tin",
+        "qty": 1,
+        "price": null,
+        "note": "Three collars, per the supplier's listing"
+      },
+      {
+        "id": "two",
+        "title": "Two tins",
+        "qty": 2,
+        "price": null,
+        "note": "Two cats, or a longer run"
+      }
+    ]
+  },
+  "final": {
+    "headline": "A Calmer Signal, Wherever They Settle.",
+    "copy": "Preview. Ordering opens once a supplier confirms the active ingredient in writing and we have checked a sample.",
+    "cta": "Shop the Calm Collar"
+  },
+  "shopify": {
+    "domain": "0b1qjx-f5.myshopify.com",
+    "handle": "calm-collar-for-cats",
+    "status": "draft, not published to any sales channel; inventory untracked",
+    "skus": {
+      "2pk": "URP-CALM-2PK",
+      "3pk": "URP-CALM-3PK",
+      "6pk": "URP-CALM-6PK"
+    }
+  },
+  "pricing": {
+    "decidedOn": "2026-12-17",
+    "display": false,
+    "note": "Pack ladder from the 16/17 Dec pricing deep dive, hero is the 3-pack. Not shown on the site until ordering opens. Landed cost is an estimate ($1.90 to $2.10 per collar) with no supplier quote yet.",
+    "packs": [
+      {
+        "id": "2pk",
+        "collars": 2,
+        "price": 24.99
+      },
+      {
+        "id": "3pk",
+        "collars": 3,
+        "price": 39.99,
+        "hero": true
+      },
+      {
+        "id": "6pk",
+        "collars": 6,
+        "price": 62.0
+      }
+    ]
+  },
+  "benefitsHeading": "Made to Go Where They Go. Honest About the Rest."
+}

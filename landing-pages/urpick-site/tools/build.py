@@ -37,7 +37,7 @@ for _cp in sorted(glob.glob(os.path.join(ROOT, "landing", "*.json"))):
 src = src.replace("{{LANDING_PRODUCTS_JSON}}", json.dumps(_landing_cfgs, ensure_ascii=False).replace("</", "<\\/"))
 for path in photos:
     name = os.path.splitext(os.path.basename(path))[0]
-    if name.startswith("cat-cave-"):   # product photos are referenced by <img src>, not as CSS backgrounds
+    if name.startswith(("cat-cave-", "calm-collar-")):   # product photos are referenced by <img src>, not as CSS backgrounds
         continue
     if deploy:
         rules.append(f".photo-{name}{{background-image:url('assets/photos/{name}.jpg')}}")
