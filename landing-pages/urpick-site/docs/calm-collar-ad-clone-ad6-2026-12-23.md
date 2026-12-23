@@ -1,6 +1,6 @@
 # Calm Collar ad: clone of Gentle Paws "comment-reply explainer" (spy ad 6)
 
-Date: 23 Dec 2026. Status: draft animatic, voice-over not yet generated, nothing published.
+Date: 23 Dec 2026. Status: v1 animatic with voice-over (Arcads text-to-speech, voice "Judy", calm American, 16 credits), nothing published. Cuts retimed to the spoken phrases; runtime 45.5 s.
 
 Reference: Gentle Paws Meta/TikTok ad, 61 s, one presenter on a sofa with a white cat, comment-reply overlays, B-roll of cats, diffuser and a fitting. Cloned for beat order and shot types only. No footage, wording, actor or music from the reference is reused.
 
@@ -44,6 +44,6 @@ Not said anywhere: wear time, success rate, breakaway, vet recommended, clinical
 ## Production notes
 
 - Animatic built locally with ffmpeg from the nine renders (Ken Burns moves, Inter captions, cream brand background, plum end card). No Arcads credits used.
-- Voice: to be generated with Arcads text-to-speech once a voice and the credit cost are approved. Music: none in the draft.
+- Voice: Arcads text-to-speech asset `calm_collar_ad6_clone_voiceover_v1` (Judy, calm, American, middle-aged), 44.4 s, 16 credits. Brand spoken as "Your Pick" and "your pick dot shop" so the synthesiser says it right. Music: none in v1.
 - Replace the renders with real sample footage when the sample arrives; the beat map does not change.
 - Do not publish until ordering status, supplier confirmation and the waitlist page are as the script says.
