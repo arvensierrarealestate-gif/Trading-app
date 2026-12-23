@@ -1,0 +1,49 @@
+# Calm Collar ad: clone of Gentle Paws "comment-reply explainer" (spy ad 6)
+
+Date: 23 Dec 2026. Status: draft animatic, voice-over not yet generated, nothing published.
+
+Reference: Gentle Paws Meta/TikTok ad, 61 s, one presenter on a sofa with a white cat, comment-reply overlays, B-roll of cats, diffuser and a fitting. Cloned for beat order and shot types only. No footage, wording, actor or music from the reference is reused.
+
+Ur Pick decisions (23 Dec): voice-over only, no presenter; visuals are the nine concept renders already on the product page; call to action is the waitlist ("Get first access at urpick.shop"); no price, no offer, no guarantee.
+
+## Beat map: reference vs Ur Pick
+
+| # | Reference beat (Gentle Paws) | Kept / cut | Ur Pick beat |
+|---|---|---|---|
+| 1 | Presenter holds collar: "people ask why we started making a calming collar for cats, here's the honest answer" | Kept as hook | VO over packshot: why a calming collar |
+| 2 | Comment-reply cards over cat clips: "Does it actually work?", "Is it just another plug-in?", "Why not just use a spray?" | Kept, generic labels | Three question cards labelled "Questions we get", no usernames, no fake comments |
+| 3 | "we started Gentle Paws because our own cats were stressed, and we only sell what we'd put on our own cats" | Rewritten | "It isn't on sale yet, because we're still checking it" |
+| 4 | "it works by carrying the calming signal a mother cat gives her kittens" | Rewritten as design, not result | "drug-free, pheromone-based, designed to carry a copy of the signal cats leave when they rub their cheek on something" |
+| 5 | "because it's a collar, that calm travels with your cat room to room instead of being stuck in one plug" | Kept | Same idea, said as design |
+| 6 | "no lavender, no chamomile, nothing we wouldn't want near our own cat's lungs" | Cut | Not confirmed in writing; nothing said |
+| 7 | "a breakaway clasp so it pops right open if it ever snags" | Rewritten | Ours is a slide buckle; fit steps only, no safety claim |
+| 8 | "it's vet recommended and made to be safe on your cat every single day" | Cut | No vet claim, no safety claim |
+| 9 | "the results speak for themselves, 120,000 homes, the spraying stop, the hiding stop, my cat finally seems calm" | Cut, replaced | "Every cat responds differently. Some show no change. We won't promise one." |
+| 10 | "if it doesn't help we'll refund you, 30 days, no hassle, try it today, buy two get one free" | Cut, replaced | "Ordering opens once our supplier confirms the details. Get first access at urpick.shop." |
+
+Runtime target 44 s (reference 61 s; the cut beats are the ones that carried claims).
+
+## Script (voice-over, about 115 words)
+
+| Time | Visual (render) | Voice-over | On-screen caption |
+|---|---|---|---|
+| 0.0 to 3.5 | Packshot, slow push in | People keep asking why we're adding a calming collar to Ur Pick. | why a calming collar? |
+| 3.5 to 8.5 | Cat on the windowsill; three question cards appear one by one | Does it actually work? Is it just another plug-in? Why not a spray? | Questions we get: Does it actually work? / Is it just another plug-in? / Why not a spray? |
+| 8.5 to 13.5 | The tin | Here's the honest answer. It isn't on sale yet, because we're still checking it. | here's the honest answer / it isn't on sale yet |
+| 13.5 to 20.5 | Cat beside the tin, slow pan | It's a drug-free, pheromone-based collar. It's designed to carry a copy of the signal cats leave when they rub their cheek on something: this spot is safe. | drug-free, pheromone-based / designed to carry a "this spot is safe" signal |
+| 20.5 to 26.5 | Cat asleep on the armchair | And because it's a collar, that signal goes where your cat goes, instead of staying by one plug. | goes where your cat goes / not stuck by one plug |
+| 26.5 to 32.5 | Fitting hands, two-finger check, scissors | A soft band with a slide buckle. Fasten it, leave two fingers of room, trim the rest. | slide buckle / two fingers of room / trim the rest |
+| 32.5 to 38.5 | Windowsill, different crop | Every cat responds differently. Some show no change. We won't promise one. And a sudden change in behaviour is a vet visit first. | every cat responds differently / some show no change / sudden change? vet first |
+| 38.5 to 41.5 | Three collars and the tin | Ordering opens once our supplier confirms the details. | ordering opens once the supplier confirms |
+| 41.5 to 45 | End card: monogram, "Get first access", urpick.shop | Get first access at urpick.shop. | Get first access / urpick.shop |
+
+## Claims check
+
+Not said anywhere: wear time, success rate, breakaway, vet recommended, clinically proven, essential-oil-free, number of customers, testimonials, price, offer, guarantee, stock, delivery time. "Pheromone-based" and "drug-free" follow the 15 Dec validation report and the 23 Dec status report wording. The renders are not labelled on screen; the product page they land on says they are concept renders.
+
+## Production notes
+
+- Animatic built locally with ffmpeg from the nine renders (Ken Burns moves, Inter captions, cream brand background, plum end card). No Arcads credits used.
+- Voice: to be generated with Arcads text-to-speech once a voice and the credit cost are approved. Music: none in the draft.
+- Replace the renders with real sample footage when the sample arrives; the beat map does not change.
+- Do not publish until ordering status, supplier confirmation and the waitlist page are as the script says.
