@@ -160,7 +160,7 @@
         <div class="note" id="buyNote" hidden></div>
         <ul class="ship" id="ship"></ul>
         <div class="more-info">
-          <details id="dimsDetails"><summary>Dimensions &amp; fit</summary>
+          <details id="dimsDetails"><summary id="dimsSummary">Dimensions &amp; fit</summary>
             <table class="specs"><caption class="sr-only">Dimensions</caption><tbody id="dimsBody"></tbody></table>
             <p class="lbl" style="margin-top:.25rem" id="measLbl" hidden>Measured on our sample</p>
             <table class="specs" id="measTable" aria-labelledby="measLbl" hidden><caption class="sr-only">Measured on our sample</caption><tbody></tbody></table>
@@ -178,7 +178,7 @@
               <div class="out" id="sizeHelpOut" role="status" aria-live="polite" hidden></div>
             </div>
           </details>
-          <details id="careDetails"><summary>Materials &amp; care</summary><table class="specs"><caption class="sr-only">Materials and care</caption><tbody id="careBody"></tbody></table></details>
+          <details id="careDetails"><summary id="careSummary">Materials &amp; care</summary><table class="specs"><caption class="sr-only">Materials and care</caption><tbody id="careBody"></tbody></table></details>
         </div>
         <div class="wait" id="waitlist" hidden>
           <b>Hear first when ordering opens</b>
@@ -318,6 +318,7 @@ var BASE = "";
     $("heroWatch").addEventListener("click", function () { track("video_open", { video: angle.video }); adv.scrollIntoView({ behavior: "smooth", block: "center" }); startAd(); });
     if (v.caption) { $("adCaption").hidden = false; $("adCaption").textContent = v.caption; }
   } else { adv.classList.add("empty"); adv.setAttribute("role", "img"); adv.setAttribute("aria-label", (v && v.title ? v.title : "Ad video") + " (placeholder, footage pending)"); adv.innerHTML = esc(v ? v.label : "Ad video") + "<br><small style='font-weight:500;text-transform:none;letter-spacing:0'>Footage not supplied yet</small>"; $("heroWatch").hidden = true; }
+  $("heroWatch").hidden = !angle.video; $("heroWatch").style.display = angle.video ? "" : "none";
   $("heroWatch").querySelector("span").textContent = (angleKey === "education" || angleKey === "product" || angleKey === "box") ? "Watch the video" : "Watch Bruce’s Story";
 
   // ── 2. Gallery (shared by every angle; photos follow the selected design) ──
@@ -341,7 +342,7 @@ var BASE = "";
     $("thumbs").innerHTML = G.map(function (g, i) { var src = srcFor(g, "src"), th = srcFor(g, "thumb") || src; return '<li><button type="button" data-i="' + i + '" aria-pressed="false" aria-label="' + esc(g.label) + (src ? "" : ", final photo pending") + '"><span class="t">' + (src ? '<img src="' + esc(BASE + th) + '" alt="" loading="lazy">' : (i + 1)) + '</span><span class="l">' + esc(g.label) + '</span></button></li>'; }).join("");
     Array.prototype.forEach.call($("thumbs").querySelectorAll("button"), function (b) { b.addEventListener("click", function () { gi = +b.getAttribute("data-i"); renderMain(); track("product_detail_interaction", { detail: G[gi].label }); }); });
     var have = G.filter(function (g) { return srcFor(g, "src"); }).length;
-    $("galNote").hidden = false; $("galNote").textContent = have === G.length ? "All " + G.length + " views photographed for the " + selected.edition + "." : have ? have + " of " + G.length + " views photographed for the " + selected.edition + "; the rest follow once the sample arrives." : "Photography of the " + selected.edition + " follows once the sample arrives.";
+    $("galNote").hidden = false; $("galNote").textContent = have === G.length ? "All " + G.length + " views photographed for the " + selected.edition + "." : have ? have + " of " + G.length + " views photographed for the " + selected.edition + "; the rest follow once the sample arrives." : "Photography of the " + selected.edition + " follows once the sample arrives."; if (CONFIG.media.sourceNote) $("galNote").textContent += " " + CONFIG.media.sourceNote;
   }
   function renderGallery() { G = views(); if (gi >= G.length) gi = 0; renderThumbs(); renderMain(); }
   // lightbox
@@ -412,14 +413,17 @@ var BASE = "";
   function renderDims() {
     var confirmedSize = selected.size ? SZ.filter(function (z) { return z.id === selected.size; })[0] : null, cur = confirmedSize || sizeSel;
     var ext = cur ? '<b>' + esc(cur.name) + '</b> · ' + esc(sizeText(cur)) + (confirmedSize ? "" : ' <span class="fine2" style="display:inline">(reference)</span>') : '<span class="dev">Size confirmation pending</span> Select a size below to see its overall dimensions.';
-    $("dimsBody").innerHTML = [["External size", ext], ["Usable interior", S.interior ? esc(S.interior) : tbc], ["Entrance", S.entrance ? esc(S.entrance) : tbc], ["Weight", S.weight ? esc(S.weight) : tbc]].map(function (r) { return "<tr><th scope=\"row\">" + esc(r[0]) + "</th><td>" + r[1] + "</td></tr>"; }).join("");
+    var rows = (CONFIG.specRows || [["Usable interior", "interior"], ["Entrance", "entrance"], ["Weight", "weight"]]).map(function (r) { return [r[0], S[r[1]] ? esc(S[r[1]]) : tbc]; });
+    $("dimsBody").innerHTML = (SZ.length ? [["External size", ext]] : []).concat(rows).map(function (r) { return "<tr><th scope=\"row\">" + esc(r[0]) + "</th><td>" + r[1] + "</td></tr>"; }).join("");
     $("sizeTable").querySelector("tbody").innerHTML = SZ.map(function (z) { var on = cur && cur.id === z.id; return '<tr data-id="' + esc(z.id) + '" aria-selected="' + !!on + '"><th scope="row"><button type="button" class="pick" aria-pressed="' + !!on + '">' + esc(z.name) + '</button></th><td>' + esc(z.cm.join(" × ")) + '</td><td>' + esc(z["in"].join(" × ")) + '</td></tr>'; }).join("");
     Array.prototype.forEach.call($("sizeTable").querySelectorAll(".pick"), function (b) { b.addEventListener("click", function () { var id = b.closest("tr").getAttribute("data-id"); sizeSel = SZ.filter(function (z) { return z.id === id; })[0]; renderDims(); track("size_guide_select", { size: id }); }); });
   }
   renderDims();
+  if (CONFIG.specsTitle) $("dimsSummary").textContent = CONFIG.specsTitle; if (CONFIG.careTitle) $("careSummary").textContent = CONFIG.careTitle;
+  if (!SZ.length) { ["sizeLbl", "sizeTable", "sizesNote", "fitTip", "sizeHelp"].forEach(function (id) { $(id).hidden = true; }); }
   if (CONFIG.measured && CONFIG.measured.rows && CONFIG.measured.rows.length) { $("measLbl").hidden = false; $("measTable").hidden = false; $("measNote").hidden = false; $("measTable").querySelector("tbody").innerHTML = CONFIG.measured.rows.map(function (r) { return "<tr><th scope=\"row\">" + esc(r[0]) + "</th><td>" + esc(r[1]) + "</td></tr>"; }).join(""); $("measNote").textContent = CONFIG.measured.source || ""; }
   $("sizesNote").textContent = CONFIG.sizesNote || ""; if (CONFIG.fitTip) $("fitTip").innerHTML = "<b>" + esc(CONFIG.fitTip.title) + "</b>" + esc(CONFIG.fitTip.text);
-  $("careBody").innerHTML = [["Materials", S.materials], ["Construction", S.construction], ["Care", S.care], ["Safety", S.safety]].map(function (r) { return "<tr><th scope=\"row\">" + esc(r[0]) + "</th><td>" + (r[1] ? esc(r[1]) : tbc) + "</td></tr>"; }).join("");
+  $("careBody").innerHTML = (CONFIG.careRows || [["Materials", "materials"], ["Construction", "construction"], ["Care", "care"], ["Safety", "safety"]]).map(function (r) { return [r[0], S[r[1]]]; }).map(function (r) { return "<tr><th scope=\"row\">" + esc(r[0]) + "</th><td>" + (r[1] ? esc(r[1]) : tbc) + "</td></tr>"; }).join("");
   $("dimsDetails").addEventListener("toggle", function () { if ($("dimsDetails").open) track("size_guide_open", {}); });
   // Which size? A scripted comparison of the cat's measured length with the supplier's EXTERNAL sizes. It never claims a fit: interior measurements are pending and the sizes are not independently verified. Measured inside figures, once taped on the real sample, go in CONFIG.measured and render as their own table.
   $("sizeHelpForm").addEventListener("submit", function (e) {
@@ -455,6 +459,7 @@ var BASE = "";
   upsRender();
 
   // ── 4. Benefits + FAQ (shared) ──
+  if (CONFIG.benefitsHeading) $("whyTitle").textContent = CONFIG.benefitsHeading;
   $("benefitCards").innerHTML = CONFIG.benefits.slice(0, 3).map(function (b) { return '<div class="card"><h3>' + esc(b.title) + '</h3><p>' + esc(b.text) + '</p></div>'; }).join("");
   $("faq").innerHTML = CONFIG.faq.map(function (f) {
     var body = esc(f.a);
