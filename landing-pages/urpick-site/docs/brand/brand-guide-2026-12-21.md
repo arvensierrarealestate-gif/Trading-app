@@ -41,3 +41,6 @@ Round lid artwork for the Calm Collar, three editions (Plum, Grey, Cream), 1200 
 
 ## Social avatars (29 Dec 2026)
 `assets/brand/urpick-avatar-plum-on-cream-400.png` and `urpick-avatar-cream-on-plum-400.png`: 400 x 400 PNG exports of the plum monogram for TikTok, Instagram and Facebook profile photos. Plum on cream is the default; cream on plum is for dark app themes. Monogram sits inside a 56 px margin so it survives the circular crop. Rendered from `urpick-logo-mono-plum.svg`; no new artwork.
+
+## Social handles (29 Dec 2026)
+TikTok: @urpick.shop, https://www.tiktok.com/@urpick.shop. Business account, display name "Ur Pick", plum-on-cream avatar, website link to https://urpick.shop. Every caption and end card that names a handle uses @urpick.shop. Instagram and Facebook Page handles to be recorded when created; they should match.
