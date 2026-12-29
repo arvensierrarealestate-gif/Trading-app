@@ -38,3 +38,6 @@ The theme change (plum for sage, peach tints for sand, Bodoni Moda for Fraunces,
 
 ## Calm Collar tin label (digital mockup, 29 Dec 2026)
 Round lid artwork for the Calm Collar, three editions (Plum, Grey, Cream), 1200 px: `calm-collar-tin-label-{plum,grey,cream}.png`, source `calm-collar-tin-label.html` (needs the Bodoni Moda TTFs beside it: BodoniModa-normal-400, normal-500, italic-400, from Google Fonts). Digital use only for now: it replaces the supplier's lid artwork in renders and listing images. It carries no claims: no "clinically proven", no day count, no ingredient, no neck size. The physical label, if ever printed, also needs the warning block and country of origin, and waits for the written supplier spec.
+
+## Social avatars (29 Dec 2026)
+`assets/brand/urpick-avatar-plum-on-cream-400.png` and `urpick-avatar-cream-on-plum-400.png`: 400 x 400 PNG exports of the plum monogram for TikTok, Instagram and Facebook profile photos. Plum on cream is the default; cream on plum is for dark app themes. Monogram sits inside a 56 px margin so it survives the circular crop. Rendered from `urpick-logo-mono-plum.svg`; no new artwork.
