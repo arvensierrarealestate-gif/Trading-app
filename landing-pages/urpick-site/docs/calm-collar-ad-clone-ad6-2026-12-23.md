@@ -47,3 +47,6 @@ Not said anywhere: wear time, success rate, breakaway, vet recommended, clinical
 - Voice: Arcads text-to-speech asset `calm_collar_ad6_clone_voiceover_v1` (Judy, calm, American, middle-aged), 44.4 s, 16 credits. Brand spoken as "Your Pick" and "your pick dot shop" so the synthesiser says it right. Music: none in v1.
 - Replace the renders with real sample footage when the sample arrives; the beat map does not change.
 - Do not publish until ordering status, supplier confirmation and the waitlist page are as the script says.
+
+## v2, 29 Dec 2026: Ur Pick packaging in the tin and pack beats
+Same cut, same voice, same captions as v1 (45.5 s). The two product beats ("here's the honest answer / it isn't on sale yet" at 7.6 to 12.0 s, and "ordering opens once the supplier confirms" at 39.4 to 42.4 s) now show the tin with the Ur Pick Plum edition label from `docs/brand/calm-collar-tin-label-plum.png`, composited locally onto the existing concept renders (ellipse fit on the lid, label shaded by the lid's own lighting). No Arcads credits spent. Files: `docs/ads/calm-collar-ad6-clone-v2.mp4`, source stills `docs/ads/calm-collar-tin-branded-concept.jpg` and `docs/ads/calm-collar-pack-branded-concept.jpg`. Still concept renders, not photographs; still unpublished.
