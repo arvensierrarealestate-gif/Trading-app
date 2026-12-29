@@ -1,6 +1,6 @@
 # Calm Collar ad: clone of Gentle Paws "comment-reply explainer" (spy ad 6)
 
-Date: 23 Dec 2026. Status: v1 approved 23 Dec 2026 (voice-over by Arcads text-to-speech, voice "Judy", calm American, 16 credits). File: docs/ads/calm-collar-ad6-clone-v1.mp4. Not published; held until the waitlist page and supplier confirmation are in place. Cuts retimed to the spoken phrases; runtime 45.5 s.
+Date: 23 Dec 2026. Status: v3 built 29 Dec 2026, awaiting approval; v1 approved 23 Dec 2026 (voice-over by Arcads text-to-speech, voice "Judy", calm American, 16 credits). File: docs/ads/calm-collar-ad6-clone-v1.mp4. Not published; held until the waitlist page and supplier confirmation are in place. Cuts retimed to the spoken phrases; runtime 45.5 s.
 
 Reference: Gentle Paws Meta/TikTok ad, 61 s, one presenter on a sofa with a white cat, comment-reply overlays, B-roll of cats, diffuser and a fitting. Cloned for beat order and shot types only. No footage, wording, actor or music from the reference is reused.
 
@@ -29,12 +29,12 @@ Runtime target 44 s (reference 61 s; the cut beats are the ones that carried cla
 |---|---|---|---|
 | 0.0 to 3.5 | Packshot, slow push in | People keep asking why we're adding a calming collar to Ur Pick. | why a calming collar? |
 | 3.5 to 8.5 | Cat on the windowsill; three question cards appear one by one | Does it actually work? Is it just another plug-in? Why not a spray? | Questions we get: Does it actually work? / Is it just another plug-in? / Why not a spray? |
-| 8.5 to 13.5 | The tin | Here's the honest answer. It isn't on sale yet, because we're still checking it. | here's the honest answer / it isn't on sale yet |
+| 8.5 to 13.5 | The tin | Here's the honest answer. It isn't on sale yet, because we're still checking it. (v3: Here's the honest answer. It isn't on sale yet. It's coming soon.) | here's the honest answer / it isn't on sale yet (v3: coming soon) |
 | 13.5 to 20.5 | Cat beside the tin, slow pan | It's a drug-free, pheromone-based collar. It's designed to carry a copy of the signal cats leave when they rub their cheek on something: this spot is safe. | drug-free, pheromone-based / designed to carry a "this spot is safe" signal |
 | 20.5 to 26.5 | Cat asleep on the armchair | And because it's a collar, that signal goes where your cat goes, instead of staying by one plug. | goes where your cat goes / not stuck by one plug |
 | 26.5 to 32.5 | Fitting hands, two-finger check, scissors | A soft band with a slide buckle. Fasten it, leave two fingers of room, trim the rest. | slide buckle / two fingers of room / trim the rest |
 | 32.5 to 38.5 | Windowsill, different crop | Every cat responds differently. Some show no change. We won't promise one. And a sudden change in behaviour is a vet visit first. | every cat responds differently / some show no change / sudden change? vet first |
-| 38.5 to 41.5 | Three collars and the tin | Ordering opens once our supplier confirms the details. | ordering opens once the supplier confirms |
+| 38.5 to 41.5 | Three collars and the tin | Ordering opens once our supplier confirms the details. (v3: Coming soon. Join the waitlist and you'll hear first.) | ordering opens once the supplier confirms (v3: coming soon / join the waitlist) |
 | 41.5 to 45 | End card: monogram, "Get first access", urpick.shop | Get first access at urpick.shop. | Get first access / urpick.shop |
 
 ## Claims check
@@ -50,3 +50,6 @@ Not said anywhere: wear time, success rate, breakaway, vet recommended, clinical
 
 ## v2, 29 Dec 2026: Ur Pick packaging in the tin and pack beats
 Same cut, same voice, same captions as v1 (45.5 s). The two product beats ("here's the honest answer / it isn't on sale yet" at 7.6 to 12.0 s, and "ordering opens once the supplier confirms" at 39.4 to 42.4 s) now show the tin with the Ur Pick Plum edition label from `docs/brand/calm-collar-tin-label-plum.png`, composited locally onto the existing concept renders (ellipse fit on the lid, label shaded by the lid's own lighting). No Arcads credits spent. Files: `docs/ads/calm-collar-ad6-clone-v2.mp4`, source stills `docs/ads/calm-collar-tin-branded-concept.jpg` and `docs/ads/calm-collar-pack-branded-concept.jpg`. Still concept renders, not photographs; still unpublished.
+
+## v3, 29 Dec 2026: "coming soon" wording, supplier and checking removed from the ad
+Owner's direction: present the collar as coming soon with the waitlist open, and keep the supplier process out of the ad. Two voice lines re-recorded with the same Judy voice (Arcads text-to-speech, 8 credits each, 16 in total): "Here's the honest answer. It isn't on sale yet. It's coming soon." and "Coming soon. Join the waitlist and you'll hear first." Spliced into the v1 track at the original pauses; the tin beat grew to 4.85 s and the pack beat to 3.62 s to fit; runtime 46.6 s. Captions now read "here's the honest answer / coming soon" and "coming soon / join the waitlist"; end card line "Coming soon. Join the waitlist and hear first." Everything else as v2 (Ur Pick tin label in the product beats). Claims check unchanged: still says it is not on sale, still no outcome, price, duration or ingredient claim. Files: `docs/ads/calm-collar-ad6-clone-v3.mp4`, build script `docs/ads/calm-collar-ad6-build-v3.py`. Not published.
