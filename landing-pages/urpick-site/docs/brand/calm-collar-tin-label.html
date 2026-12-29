@@ -1,0 +1,39 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:BM;src:url(BodoniModa-normal-400.ttf)}@font-face{font-family:BM;font-weight:500;src:url(BodoniModa-normal-500.ttf)}@font-face{font-family:BMI;font-style:italic;src:url(BodoniModa-italic-400.ttf)}
+body{margin:0;background:#ddd;font-family:Inter,sans-serif}
+.lab{position:relative;width:1200px;height:1200px;border-radius:50%;overflow:hidden;background:var(--bg);color:var(--ink);display:grid;place-items:center}
+.ring{position:absolute;inset:0}
+.ring text{font-family:Inter;font-weight:600;font-size:36px;letter-spacing:.2em;fill:var(--ring)}
+.in{position:absolute;inset:92px;border-radius:50%;background:var(--inner);border:3px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px 100px;box-sizing:border-box}
+.in img{width:250px;margin-bottom:0}
+.word{font-family:BM;font-size:112px;letter-spacing:.01em;line-height:1;display:flex;gap:16px;align-items:baseline}.word .p{color:var(--accent)}
+.tag{font-size:19px;letter-spacing:.22em;color:var(--muted);margin:8px 0 36px;font-weight:500}
+.prod{font-family:BM;font-weight:500;font-size:88px;line-height:1.02}
+.ed{font-family:BMI;font-style:italic;font-size:50px;color:var(--accent);margin:14px 0 34px}
+.spec{font-size:27px;line-height:1.5;color:var(--ink);max-width:720px}
+.spec b{font-weight:600}
+.foot{margin-top:26px;font-size:18px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600}
+</style>
+<script>
+function ring(id){const s=`<svg class="ring" viewBox="0 0 1200 1200"><defs><path id="c${id}" d="M600,600 m-552,0 a552,552 0 1,1 1104,0 a552,552 0 1,1 -1104,0"/></defs><text textLength="3466" lengthAdjust="spacing"><textPath href="#c${id}" startOffset="0" textLength="3466" lengthAdjust="spacing">THREE COLLARS PER TIN  ·  TRIM TO FIT  ·  SLIDE BUCKLE, SUPERVISED WEAR  ·  FOR CATS  ·  URPICK.SHOP  ·  </textPath></text></svg>`;document.write(s)}
+</script>
+<div class="lab" id="plum" style="--bg:#452B2F;--inner:#FFF8F1;--ink:#2B1A1E;--accent:#C97A3E;--muted:#7E6A6E;--ring:#FEC89A;--line:#F5D4B6">
+<script>ring(1)</script>
+<div class="in"><img src="../../assets/brand/urpick-logo-mono-plum.svg"><div class="word"><span>Ur</span><span class="p">Pick</span></div><div class="tag">IT'S YOUR PICK, ALWAYS</div>
+<div class="prod">Calm Collar<br>for Cats</div><div class="ed">Plum edition</div>
+<div class="spec"><b>Three collars</b> in a sealed tin<br>Smooth silicone band, trim to fit<br>Slide buckle, not breakaway: supervised wear</div>
+<div class="foot">Fitting and care at urpick.shop</div></div></div>
+
+<div class="lab" id="grey" style="--bg:#7E6A6E;--inner:#FFF8F1;--ink:#2B1A1E;--accent:#452B2F;--muted:#7E6A6E;--ring:#FFF8F1;--line:#E6DCD6">
+<script>ring(2)</script>
+<div class="in"><img src="../../assets/brand/urpick-logo-mono-plum.svg"><div class="word"><span>Ur</span><span class="p" style="color:#7E6A6E">Pick</span></div><div class="tag">IT'S YOUR PICK, ALWAYS</div>
+<div class="prod">Calm Collar<br>for Cats</div><div class="ed" style="color:#7E6A6E">Grey edition</div>
+<div class="spec"><b>Three collars</b> in a sealed tin<br>Smooth silicone band, trim to fit<br>Slide buckle, not breakaway: supervised wear</div>
+<div class="foot">Fitting and care at urpick.shop</div></div></div>
+
+<div class="lab" id="cream" style="--bg:#FEC89A;--inner:#FFF8F1;--ink:#2B1A1E;--accent:#C97A3E;--muted:#7E6A6E;--ring:#452B2F;--line:#F5D4B6">
+<script>ring(3)</script>
+<div class="in"><img src="../../assets/brand/urpick-logo-mono-plum.svg"><div class="word"><span>Ur</span><span class="p">Pick</span></div><div class="tag">IT'S YOUR PICK, ALWAYS</div>
+<div class="prod">Calm Collar<br>for Cats</div><div class="ed">Cream edition</div>
+<div class="spec"><b>Three collars</b> in a sealed tin<br>Smooth silicone band, trim to fit<br>Slide buckle, not breakaway: supervised wear</div>
+<div class="foot">Fitting and care at urpick.shop</div></div></div>

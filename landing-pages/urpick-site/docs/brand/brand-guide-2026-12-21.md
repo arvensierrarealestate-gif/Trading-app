@@ -35,3 +35,6 @@ Carton / mailer label, 4 × 6 in, two editions: `docs/brand/carton-label-xl-2026
 
 ## Site
 The theme change (plum for sage, peach tints for sand, Bodoni Moda for Fraunces, logo in the header, "Ur Pick" wording) is in `index.src.html`, `landing/template.html` and `landing/cozy-cat-cave.json`, built by `tools/build.py`. Rules that still hold: no fabricated reviews, prices, stock or fit claims; the approved shipping and returns wording stays until ordering opens.
+
+## Calm Collar tin label (digital mockup, 29 Dec 2026)
+Round lid artwork for the Calm Collar, three editions (Plum, Grey, Cream), 1200 px: `calm-collar-tin-label-{plum,grey,cream}.png`, source `calm-collar-tin-label.html` (needs the Bodoni Moda TTFs beside it: BodoniModa-normal-400, normal-500, italic-400, from Google Fonts). Digital use only for now: it replaces the supplier's lid artwork in renders and listing images. It carries no claims: no "clinically proven", no day count, no ingredient, no neck size. The physical label, if ever printed, also needs the warning block and country of origin, and waits for the written supplier spec.
