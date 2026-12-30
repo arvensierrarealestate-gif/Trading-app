@@ -1,6 +1,6 @@
 # Calm Collar ad: clone of Gentle Paws "comment-reply explainer" (spy ad 6)
 
-Date: 23 Dec 2026. Status: v3 built 29 Dec 2026, awaiting approval; v1 approved 23 Dec 2026 (voice-over by Arcads text-to-speech, voice "Judy", calm American, 16 credits). File: docs/ads/calm-collar-ad6-clone-v1.mp4. Not published; held until the waitlist page and supplier confirmation are in place. Cuts retimed to the spoken phrases; runtime 45.5 s.
+Date: 23 Dec 2026. Status: v4 built 30 Dec 2026, awaiting approval (v2 and v3 withdrawn: branded tin); v1 approved 23 Dec 2026 (voice-over by Arcads text-to-speech, voice "Judy", calm American, 16 credits). File: docs/ads/calm-collar-ad6-clone-v1.mp4. Not published; held until the waitlist page and supplier confirmation are in place. Cuts retimed to the spoken phrases; runtime 45.5 s.
 
 Reference: Gentle Paws Meta/TikTok ad, 61 s, one presenter on a sofa with a white cat, comment-reply overlays, B-roll of cats, diffuser and a fitting. Cloned for beat order and shot types only. No footage, wording, actor or music from the reference is reused.
 
@@ -53,3 +53,6 @@ Same cut, same voice, same captions as v1 (45.5 s). The two product beats ("here
 
 ## v3, 29 Dec 2026: "coming soon" wording, supplier and checking removed from the ad
 Owner's direction: present the collar as coming soon with the waitlist open, and keep the supplier process out of the ad. Two voice lines re-recorded with the same Judy voice (Arcads text-to-speech, 8 credits each, 16 in total): "Here's the honest answer. It isn't on sale yet. It's coming soon." and "Coming soon. Join the waitlist and you'll hear first." Spliced into the v1 track at the original pauses; the tin beat grew to 4.85 s and the pack beat to 3.62 s to fit; runtime 46.6 s. Captions now read "here's the honest answer / coming soon" and "coming soon / join the waitlist"; end card line "Coming soon. Join the waitlist and hear first." Everything else as v2 (Ur Pick tin label in the product beats). Claims check unchanged: still says it is not on sale, still no outcome, price, duration or ingredient claim. Files: `docs/ads/calm-collar-ad6-clone-v3.mp4`, build script `docs/ads/calm-collar-ad6-build-v3.py`. Not published.
+
+## v4, 30 Dec 2026: plain tin restored, v3 wording kept
+Owner's decision 30 Dec: no white labelling on the collar. The collar ships in the supplier's packaging, so the Ur Pick tin label must not appear in the ad or on the product page. v4 = v3 audio, captions and end card on the original v1 renders (plain purple tin, no label). Runtime 46.6 s, no credits spent. v2 and v3 are withdrawn and kept only for the record; the branded tin stills were removed from docs/ads. The label artwork in docs/brand stays as an unused mockup. File: `docs/ads/calm-collar-ad6-clone-v4.mp4`. Not published.

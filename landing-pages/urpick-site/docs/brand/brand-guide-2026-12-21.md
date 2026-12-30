@@ -44,3 +44,6 @@ Round lid artwork for the Calm Collar, three editions (Plum, Grey, Cream), 1200 
 
 ## Social handles (29 Dec 2026)
 TikTok: @urpick.shop, https://www.tiktok.com/@urpick.shop. Business account, display name "Ur Pick", plum-on-cream avatar, website link to https://urpick.shop. Every caption and end card that names a handle uses @urpick.shop. Instagram and Facebook Page handles to be recorded when created; they should match.
+
+## Calm Collar tin label: not in use (30 Dec 2026)
+Owner's decision: no white labelling on the collar. The collar is sold in the supplier's own packaging. The three tin label editions above are kept as archived mockups only and must not appear on the site, in ads or in anything sent to the supplier. Ur Pick branding on the collar line is limited to the mailer or carton label, the product page and the ad end cards.
