@@ -1,0 +1,45 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:BM;src:url(BodoniModa-normal-400.ttf)}
+@font-face{font-family:BM;font-weight:500;src:url(BodoniModa-normal-500.ttf)}
+@font-face{font-family:BMI;font-style:italic;src:url(BodoniModa-italic-400.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#ddd;font-family:Inter,sans-serif}
+.ad{position:relative;overflow:hidden;background:var(--panel);color:var(--ink)}
+.ad.f{width:1080px;height:1350px}
+.ad.s{width:1080px;height:1920px}
+.ph{position:absolute;left:0;top:0;width:1080px;overflow:hidden}
+.f .ph{height:730px}.s .ph{height:1230px}
+.ph img{width:100%;height:100%;object-fit:cover;filter:saturate(.96);object-position:50% 58%}
+.ph:before{content:"";position:absolute;left:0;right:0;top:0;height:220px;background:linear-gradient(to bottom,rgba(20,10,12,.45),rgba(20,10,12,0));z-index:1}
+.ph:after{content:"";position:absolute;left:0;right:0;bottom:0;height:140px;background:linear-gradient(to bottom,rgba(0,0,0,0),var(--panel))}
+.mono{position:absolute;left:64px;top:56px;width:118px;filter:drop-shadow(0 2px 8px rgba(0,0,0,.5))}
+.tag{position:absolute;right:64px;top:70px;font-size:22px;letter-spacing:.24em;text-transform:uppercase;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.45);font-weight:600}
+.txt{position:absolute;left:72px;right:72px}
+.f .txt{top:758px}.s .txt{top:1270px}
+.kick{font-size:24px;letter-spacing:.26em;text-transform:uppercase;font-weight:600;color:var(--accent);margin-bottom:18px}
+h1{font-family:BM;font-weight:400;font-size:90px;line-height:1.0;letter-spacing:-.01em;margin-bottom:26px}
+h1 i{font-family:BMI;font-style:italic}
+.sub{font-size:30px;line-height:1.4;color:var(--sub);max-width:900px;margin-bottom:28px}
+.cta{display:inline-flex;align-items:center;gap:22px}
+.btn{background:var(--btn);color:var(--btntxt);font-weight:700;font-size:30px;letter-spacing:.14em;text-transform:uppercase;padding:26px 48px;border-radius:999px}
+.url{font-family:BM;font-weight:500;font-size:38px;color:var(--accent)}
+.foot{position:absolute;left:72px;right:72px;bottom:34px;font-size:21px;color:var(--sub);letter-spacing:.02em}
+.A{--panel:#FFF8F1;--ink:#2B1A1E;--sub:#6F5F62;--accent:#C97A3E;--btn:#452B2F;--btntxt:#FFF8F1}
+.B{--panel:#452B2F;--ink:#FFF8F1;--sub:#D9C8C0;--accent:#FEC89A;--btn:#FEC89A;--btntxt:#2E1B1F}
+</style></head><body>
+<script>
+const V=[['A','f'],['A','s'],['B','f'],['B','s']];
+for(const [t,sz] of V){document.write(`
+<div class="ad ${t} ${sz}" id="${t}${sz}">
+ <div class="ph"><img src="photo.jpg"></div>
+ <img class="mono" src="${t==='A'?'mono-cream.svg':'mono-cream.svg'}">
+ <div class="tag">Coming soon</div>
+ <div class="txt">
+  <div class="kick">The Calm Collar for Cats</div>
+  <h1>A familiar signal,<br><i>wherever</i> they go.</h1>
+  <div class="sub">A wearable collar inspired by the natural signals cats leave when they rub their cheeks on a favourite spot. Coming soon. Join the waitlist and you'll hear first.</div>
+  <div class="cta"><div class="btn">Get first access</div><div class="url">urpick.shop</div></div>
+ </div>
+ <div class="foot">Concept render, not a photograph. Not on sale yet.</div>
+</div><br>`)}
+</script></body></html>
