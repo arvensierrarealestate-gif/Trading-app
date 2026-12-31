@@ -1,0 +1,47 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:BM;src:url(BodoniModa-normal-400.ttf)}
+@font-face{font-family:BM;font-weight:500;src:url(BodoniModa-normal-500.ttf)}
+@font-face{font-family:BMI;font-style:italic;src:url(BodoniModa-italic-400.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#ddd;font-family:Inter,sans-serif}
+.ad{position:relative;overflow:hidden;background:#FFF8F1;color:#2B1A1E;padding:0 72px}
+.f{width:1080px;height:1350px}.s{width:1080px;height:1920px}
+.top{display:flex;justify-content:space-between;align-items:center;padding-top:60px}
+.top img{width:96px}
+.tag{font-size:22px;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:#C97A3E}
+.kick{font-size:24px;letter-spacing:.26em;text-transform:uppercase;font-weight:600;color:#C97A3E;margin-top:56px;margin-bottom:16px}
+h1{font-family:BM;font-weight:400;font-size:92px;line-height:1.0;letter-spacing:-.01em}
+h1 i{font-family:BMI;font-style:italic}
+.hero{margin-top:40px;border-radius:28px;overflow:hidden;width:936px}
+.f .hero{display:none}.s .hero{height:520px}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.steps{display:flex;gap:24px;margin-top:40px}
+.st{flex:1;background:#fff;border-radius:24px;overflow:hidden;border:1px solid #F5D4B6}
+.st img{width:100%;height:296px}
+.f .st img{height:400px}
+.x{;object-fit:cover;display:block}
+.st .c{padding:22px 22px 26px}
+.st .n{font-family:BM;font-weight:500;font-size:44px;color:#C97A3E;line-height:1}
+.st .t{font-size:26px;font-weight:600;margin-top:8px;line-height:1.25}
+.st .d{font-size:21px;color:#6F5F62;margin-top:8px;line-height:1.35}
+.cta{display:flex;align-items:center;gap:22px;margin-top:52px}
+.btn{background:#452B2F;color:#FFF8F1;font-weight:700;font-size:30px;letter-spacing:.14em;text-transform:uppercase;padding:26px 48px;border-radius:999px}
+.url{font-family:BM;font-weight:500;font-size:38px;color:#C97A3E}
+.foot{position:absolute;left:72px;right:72px;bottom:34px;font-size:21px;color:#6F5F62}
+</style></head><body>
+<script>
+for(const sz of ['f','s']){document.write(`
+<div class="ad ${sz}" id="${sz}">
+ <div class="top"><img src="mono.svg"><div class="tag">Coming soon</div></div>
+ <div class="kick">The Calm Collar for Cats</div>
+ <h1>Fits in <i>three</i><br>easy steps.</h1>
+ <div class="hero"><img src="hero.jpg"></div>
+ <div class="steps">
+  <div class="st"><img src="s1.jpg"><div class="c"><div class="n">1</div><div class="t">Fasten the slide buckle</div><div class="d">A smooth silicone band, no clips.</div></div></div>
+  <div class="st"><img src="s2.jpg"><div class="c"><div class="n">2</div><div class="t">Leave two fingers of room</div><div class="d">Snug, never tight.</div></div></div>
+  <div class="st"><img src="s3.jpg"><div class="c"><div class="n">3</div><div class="t">Trim the rest</div><div class="d">Cut the tail to size, done.</div></div></div>
+ </div>
+ <div class="cta"><div class="btn">Get first access</div><div class="url">urpick.shop</div></div>
+ <div class="foot">Concept renders, not photographs. Slide buckle, not breakaway. Not on sale yet.</div>
+</div><br>`)}
+</script></body></html>
