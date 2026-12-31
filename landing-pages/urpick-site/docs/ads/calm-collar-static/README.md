@@ -6,4 +6,8 @@ Copy: "The Calm Collar for Cats / A familiar signal, wherever they go. / A weara
 
 Claims check: no calming or behaviour outcome, no "clinically proven", no concentration, no day count, no ingredient (F3 is not named on the static; "inspired by the natural signals" carries the idea), no neck size, no essential-oil statement, no price, no scarcity, no date. Waitlist is the only call to action. Must carry the AI-generated label where the platform offers one, because the image is a render.
 
-Status: for approval. Not posted. Channel: TikTok and Instagram organic alongside the v5 video; not for Facebook paid until the collar is orderable.
+Status: cream approved by the owner on 31 Dec 2026 (4:5 for feed, 9:16 for Stories and TikTok image posts). Plum held as the alternate. Not posted. Channel: TikTok and Instagram organic alongside the v5 video; not for Facebook paid until the collar is orderable.
+
+## Post copy (approved creative, organic)
+Why is Ur Pick adding a calming collar? Honest answer: it isn't on sale yet. It's coming soon. Join the waitlist at urpick.shop (link in bio) and you'll hear first.
+#urpick #calmingcollar #catsoftiktok #comingsoon
