@@ -6,4 +6,7 @@ Copy: "The Cozy Cat Cave / A cozy little space for cats. / An enclosed plush bed
 
 Claims check: no price, no discount, no scarcity, no fit or size claim, no measurements, no warmth or behaviour claim, no heated wording. "Coming soon" carries no date. Waitlist is the only call to action. Text sits in the lower 45 percent, so the Reels cover crop keeps the cat and the Meta 20 percent text guideline is comfortably met.
 
-Status: for approval. Not posted. Add the TikTok handle @urpick.shop in the caption, not on the image.
+Status: cream 4:5 approved by the owner on 31 Dec 2026 as the Facebook launch creative (organic first; paid only once ordering opens). Plum 4:5 held as the second variant for the paid A/B. Not posted yet. Add the TikTok handle @urpick.shop in the caption, not on the image.
+
+## Facebook post copy (approved creative, organic)
+Meet the Cozy Cat Cave: an enclosed plush bed with a lift-out cushion, in Cow Print and Green Dino. It's coming soon at Ur Pick. Join the waitlist at urpick.shop and you'll hear first.
